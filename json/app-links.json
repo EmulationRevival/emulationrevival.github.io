@@ -2102,19 +2102,19 @@
   "bt4TagTeamDecomp": {
     "name": "BT4 Tag Team Decomp",
     "version": "0.1.39.6",
-    "releaseDate": "2026-11-24",
+    "releaseDate": "2026-11-28",
     "firstReleaseDate": "2026-11-02",
     "assets": [
       {
         "id": "bt4tagteamdecomp",
-        "url": "https://github.com/YTReviveMe/DBZ-BT4-Tag-Team-Decomp-UWP/releases/download/v0.1.39.6/bt4.msix"
+        "url": "https://github.com/YTReviveMe/DBZ-BT4-Tag-Team-Decomp-UWP/releases/download/v0.1.39.6-R3.7/bt4.msix"
       },
       {
         "id": "bt4tagteamdecomp-dep",
-        "url": "https://github.com/YTReviveMe/DBZ-BT4-Tag-Team-Decomp-UWP/releases/download/v0.1.39.6/Microsoft.VCLibs.x64.14.00.appx"
+        "url": "https://github.com/YTReviveMe/DBZ-BT4-Tag-Team-Decomp-UWP/releases/download/v0.1.39.6-R3.7/Microsoft.VCLibs.x64.14.00.appx"
       }
     ],
-    "releaseNotesUrl": "https://github.com/YTReviveMe/DBZ-BT4-Tag-Team-Decomp-UWP/releases/tag/v0.1.39.6",
-    "releaseTag": "v0.1.39.6"
+    "releaseNotesUrl": "https://github.com/YTReviveMe/DBZ-BT4-Tag-Team-Decomp-UWP/releases/tag/v0.1.39.6-R3.7",
+    "releaseTag": "v0.1.39.6-R3.7"
   }
 }
