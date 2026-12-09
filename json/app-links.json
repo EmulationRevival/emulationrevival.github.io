@@ -1992,20 +1992,20 @@
   "warthog": {
     "name": "Warthog",
     "version": "0.9.1.2",
-    "releaseDate": "2026-11-14",
+    "releaseDate": "2026-12-09",
     "firstReleaseDate": "2026-10-18",
     "assets": [
       {
         "id": "warthog",
-        "url": "https://github.com/ChupathingyCE/warthog-UWP/releases/download/uwp-0.9.1.2/Warthog-UWP-x64.appx"
+        "url": "https://github.com/ChupathingyCE/warthog-UWP/releases/download/uwp-0.9.1c/Warthog-UWP-x64.appx"
       },
       {
         "id": "warthog-dep",
-        "url": "https://github.com/ChupathingyCE/warthog-UWP/releases/download/uwp-0.9.1.2/Microsoft.VCLibs.x64.14.00.appx"
+        "url": "https://github.com/ChupathingyCE/warthog-UWP/releases/download/uwp-0.9.1c/Microsoft.VCLibs.x64.14.00.appx"
       }
     ],
-    "releaseNotesUrl": "https://github.com/ChupathingyCE/warthog-UWP/releases/tag/uwp-0.9.1.2",
-    "releaseTag": "uwp-0.9.1.2"
+    "releaseNotesUrl": "https://github.com/ChupathingyCE/warthog-UWP/releases/tag/uwp-0.9.1c",
+    "releaseTag": "uwp-0.9.1c"
   },
   "cemu": {
     "name": "Cemu",
