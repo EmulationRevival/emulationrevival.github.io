@@ -239,17 +239,17 @@
   },
   "ppsspp": {
     "name": "PPSSPP",
-    "version": "1.20.4",
-    "releaseDate": "2026-05-16",
+    "version": "2.0",
+    "releaseDate": "2026-12-09",
     "firstReleaseDate": "2014-02-15",
     "assets": [
       {
         "id": "ppsspp",
-        "url": "https://www.ppsspp.org/files/1_20_4/ppsspp_uwp.zip"
+        "url": "https://www.ppsspp.org/files/2_0/ppsspp_uwp.zip"
       }
     ],
-    "releaseNotesUrl": "https://github.com/hrydgard/ppsspp/releases/tag/v1.20.4",
-    "releaseTag": "v1.20.4"
+    "releaseNotesUrl": "https://github.com/hrydgard/ppsspp/releases/tag/v2.0",
+    "releaseTag": "v2.0"
   },
   "supermodel": {
     "name": "Supermodel",
@@ -2101,20 +2101,20 @@
   },
   "bt4TagTeamDecomp": {
     "name": "BT4 Tag Team Decomp",
-    "version": "0.1.39.6",
-    "releaseDate": "2026-11-28",
+    "version": "0.1.40.0",
+    "releaseDate": "2026-12-09",
     "firstReleaseDate": "2026-11-02",
     "assets": [
       {
         "id": "bt4tagteamdecomp",
-        "url": "https://github.com/YTReviveMe/DBZ-BT4-Tag-Team-Decomp-UWP/releases/download/v0.1.39.6-R3.7/bt4.msix"
+        "url": "https://github.com/YTReviveMe/DBZ-BT4-Tag-Team-Decomp-UWP/releases/download/v0.1.40.0-R4/bt4.msix"
       },
       {
         "id": "bt4tagteamdecomp-dep",
-        "url": "https://github.com/YTReviveMe/DBZ-BT4-Tag-Team-Decomp-UWP/releases/download/v0.1.39.6-R3.7/Microsoft.VCLibs.x64.14.00.appx"
+        "url": "https://github.com/YTReviveMe/DBZ-BT4-Tag-Team-Decomp-UWP/releases/download/v0.1.40.0-R4/Microsoft.VCLibs.x64.14.00.appx"
       }
     ],
-    "releaseNotesUrl": "https://github.com/YTReviveMe/DBZ-BT4-Tag-Team-Decomp-UWP/releases/tag/v0.1.39.6-R3.7",
-    "releaseTag": "v0.1.39.6-R3.7"
+    "releaseNotesUrl": "https://github.com/YTReviveMe/DBZ-BT4-Tag-Team-Decomp-UWP/releases/tag/v0.1.40.0-R4",
+    "releaseTag": "v0.1.40.0-R4"
   }
 }
