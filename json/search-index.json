@@ -784,6 +784,14 @@
     "category": "Ports"
   },
   {
+    "app_id": "dbzBurstLimitRecomp",
+    "name": "DBZ Burst Limit Recomp",
+    "description": "Dragon Ball Z: Burst Limit Recompiled - native UWP port via ReXGlue static recompilation",
+    "img": "/xbox-dev-mode/images/game-ports/dbz-burst-limit-recomp.webp",
+    "url": "/xbox-dev-mode/ports.html#dbz-burst-limit-recomp",
+    "category": "Ports"
+  },
+  {
     "app_id": "usbPermissionsTool",
     "name": "USB Permissions Tool",
     "description": "Add necessary permissions to an NTFS formatted USB drive for UWP apps",

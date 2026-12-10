@@ -2116,5 +2116,23 @@
     ],
     "releaseNotesUrl": "https://github.com/YTReviveMe/DBZ-BT4-Tag-Team-Decomp-UWP/releases/tag/v0.1.40.0-R4",
     "releaseTag": "v0.1.40.0-R4"
+  },
+  "dbzBurstLimitRecomp": {
+    "name": "DBZ Burst Limit Recomp",
+    "version": "0.8.4.3",
+    "releaseDate": "2026-12-10",
+    "firstReleaseDate": "2026-12-10",
+    "assets": [
+      {
+        "id": "dbzburstlimitrecomp",
+        "url": "https://github.com/YTReviveMe/DBZ-Burst-Limit-Recompiled-uwp/releases/download/0.8.4.3/BurstLimitUWP-0.8.4.3_x64.appx"
+      },
+      {
+        "id": "dbzburstlimitrecomp-dep",
+        "url": "https://github.com/YTReviveMe/DBZ-Burst-Limit-Recompiled-uwp/releases/download/0.8.4.3/Microsoft.VCLibs.x64.14.00.appx"
+      }
+    ],
+    "releaseNotesUrl": "https://github.com/YTReviveMe/DBZ-Burst-Limit-Recompiled-uwp/releases/tag/0.8.4.3",
+    "releaseTag": "0.8.4.3"
   }
 }
