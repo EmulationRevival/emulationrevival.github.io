@@ -2145,5 +2145,21 @@
         "assetPattern": "Microsoft.VCLibs.x*.appx"
       }
     ]
+  },
+  "dbzBurstLimitRecomp": {
+    "name": "DBZ Burst Limit Recomp",
+    "repo": "YTReviveMe/DBZ-Burst-Limit-Recompiled-uwp",
+    "assets": [
+      {
+        "id": "dbzburstlimitrecomp",
+        "sourceType": "github",
+        "assetPattern": "BurstLimitUWP-*_x64.appx"
+      },
+      {
+        "id": "dbzburstlimitrecomp-dep",
+        "sourceType": "github",
+        "assetPattern": "Microsoft.VCLibs.x*.appx"
+      }
+    ]
   }
 }

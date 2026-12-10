@@ -2508,3 +2508,38 @@
   setup_guide:
     url: "https://wiki.sternserv.xyz/docs/ports/bt4-tag-team-decomp-uwp-guide/"
   tutorial_url: null
+  
+- id: "dbz-burst-limit-recomp"
+  app_id: "dbzBurstLimitRecomp"
+  title: "DBZ Burst Limit Recomp"
+  description: "Dragon Ball Z: Burst Limit Recompiled - native UWP port via ReXGlue static recompilation"
+  image: "/xbox-dev-mode/images/game-ports/dbz-burst-limit-recomp.webp"
+  alt: "DBZ Burst Limit Recomp Logo"
+  category: "Ports"
+  page_url: "/xbox-dev-mode/ports.html#dbz-burst-limit-recomp"
+  preview_url: "/previews/ports-dbz-burst-limit-recomp.html"
+  compatibility: "Xbox Series S|X"
+  requirements:
+    - "Dragon Ball Z: Burst Limit for Xbox 360, US (NTSC-U) version"
+  features: []
+  contributors:
+    developers:
+      - name: "iExplosiveRage"
+        github: "https://github.com/iExplosiveRage"
+        donations: []
+    porters:
+      - name: "ReviveMe"
+        github: "https://github.com/YTReviveMe"
+        donations:
+          - type: "kofi"
+            url: "https://ko-fi.com/reviveme"
+    maintainers: []
+  downloads:
+    - label: "DBZ Burst Limit Recomp"
+      asset_id: "dbzburstlimitrecomp"
+    - label: "Dependency File"
+      asset_id: "dbzburstlimitrecomp-dep"
+  source_code_url: "https://github.com/YTReviveMe/DBZ-Burst-Limit-Recompiled-uwp"
+  setup_guide:
+    url: "https://wiki.sternserv.xyz/docs/ports/burst-limit-recompiled-uwp-guide"  
+  tutorial_url: null
