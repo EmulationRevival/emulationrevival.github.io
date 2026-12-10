@@ -1,25 +1,25 @@
 {
   "moonlight": {
     "name": "Moonlight",
-    "version": "1.18.2.0",
-    "releaseDate": "2026-09-27",
+    "version": "1.19.0.0",
+    "releaseDate": "2026-11-07",
     "firstReleaseDate": "2023-10-17",
     "assets": [
       {
         "id": "moonlight1",
-        "url": "https://github.com/TheElixZammuto/moonlight-xbox/releases/download/1.18.2/moonlight-xbox-dx_1.18.2.0_x64.msixbundle"
+        "url": "https://github.com/TheElixZammuto/moonlight-xbox/releases/download/1.19.0/moonlight-xbox-dx_1.19.0.0_x64.msixbundle"
       },
       {
         "id": "moonlight2",
-        "url": "https://github.com/TheElixZammuto/moonlight-xbox/releases/download/1.18.2/Microsoft.UI.Xaml.2.7.appx"
+        "url": "https://github.com/TheElixZammuto/moonlight-xbox/releases/download/1.19.0/Microsoft.UI.Xaml.2.7.appx"
       },
       {
         "id": "moonlight3",
-        "url": "https://github.com/TheElixZammuto/moonlight-xbox/releases/download/1.18.2/Microsoft.VCLibs.x64.14.00.appx"
+        "url": "https://github.com/TheElixZammuto/moonlight-xbox/releases/download/1.19.0/Microsoft.VCLibs.x64.14.00.appx"
       }
     ],
-    "releaseNotesUrl": "https://github.com/TheElixZammuto/moonlight-xbox/releases/tag/1.18.2",
-    "releaseTag": "1.18.2"
+    "releaseNotesUrl": "https://github.com/TheElixZammuto/moonlight-xbox/releases/tag/1.19.0",
+    "releaseTag": "1.19.0"
   },
   "discorduwp": {
     "name": "Discord UWP",
@@ -239,17 +239,17 @@
   },
   "ppsspp": {
     "name": "PPSSPP",
-    "version": "1.20.4",
-    "releaseDate": "2026-05-16",
+    "version": "2.0",
+    "releaseDate": "2026-12-09",
     "firstReleaseDate": "2014-02-15",
     "assets": [
       {
         "id": "ppsspp",
-        "url": "https://www.ppsspp.org/files/1_20_4/ppsspp_uwp.zip"
+        "url": "https://www.ppsspp.org/files/2_0/ppsspp_uwp.zip"
       }
     ],
-    "releaseNotesUrl": "https://github.com/hrydgard/ppsspp/releases/tag/v1.20.4",
-    "releaseTag": "v1.20.4"
+    "releaseNotesUrl": "https://github.com/hrydgard/ppsspp/releases/tag/v2.0",
+    "releaseTag": "v2.0"
   },
   "supermodel": {
     "name": "Supermodel",
@@ -1869,17 +1869,17 @@
   },
   "gen1recomp": {
     "name": "Gen1Recomp",
-    "version": "0.3.99",
-    "releaseDate": "2026-10-31",
+    "version": "0.4.10",
+    "releaseDate": "2026-12-07",
     "firstReleaseDate": "2026-07-18",
     "assets": [
       {
         "id": "gen1recomp",
-        "url": "https://github.com/bryanthaboi/gen1recomp/releases/download/v0.3.99/gen1recomp-0.3.99-xbox-uwp.zip"
+        "url": "https://github.com/bryanthaboi/gen1recomp/releases/download/v0.4.10/gen1recomp-0.4.10-xbox-uwp.zip"
       }
     ],
-    "releaseNotesUrl": "https://github.com/bryanthaboi/gen1recomp/releases/tag/v0.3.99",
-    "releaseTag": "v0.3.99"
+    "releaseNotesUrl": "https://github.com/bryanthaboi/gen1recomp/releases/tag/v0.4.10",
+    "releaseTag": "v0.4.10"
   },
   "syphonFilter": {
     "name": "Syphon Filter",
@@ -1991,21 +1991,21 @@
   },
   "warthog": {
     "name": "Warthog",
-    "version": "0.8.0",
-    "releaseDate": "2026-10-27",
+    "version": "0.9.1.2",
+    "releaseDate": "2026-12-09",
     "firstReleaseDate": "2026-10-18",
     "assets": [
       {
         "id": "warthog",
-        "url": "https://github.com/YTReviveMe/warthog-UWP/releases/download/uwp-0.8.0h/Warthog-UWP-x64.appx"
+        "url": "https://github.com/ChupathingyCE/warthog-UWP/releases/download/uwp-0.9.1c/Warthog-UWP-x64.appx"
       },
       {
         "id": "warthog-dep",
-        "url": "https://github.com/YTReviveMe/warthog-UWP/releases/download/uwp-0.8.0h/Microsoft.VCLibs.x64.14.00.appx"
+        "url": "https://github.com/ChupathingyCE/warthog-UWP/releases/download/uwp-0.9.1c/Microsoft.VCLibs.x64.14.00.appx"
       }
     ],
-    "releaseNotesUrl": "https://github.com/YTReviveMe/warthog-UWP/releases/tag/uwp-0.8.0h",
-    "releaseTag": "uwp-0.8.0h"
+    "releaseNotesUrl": "https://github.com/ChupathingyCE/warthog-UWP/releases/tag/uwp-0.9.1c",
+    "releaseTag": "uwp-0.9.1c"
   },
   "cemu": {
     "name": "Cemu",
@@ -2083,20 +2083,38 @@
   },
   "tenkaichi3decomp": {
     "name": "Tenkaichi3Decomp",
-    "version": "0.1.39.1",
-    "releaseDate": "2026-10-28",
+    "version": "0.1.39.7",
+    "releaseDate": "2026-12-05",
     "firstReleaseDate": "2026-10-27",
     "assets": [
       {
         "id": "tenkaichi3decomp",
-        "url": "https://github.com/YTReviveMe/Tenkaichi3Decomp-UWP/releases/download/0.1.39/bt3.msix"
+        "url": "https://github.com/YTReviveMe/Tenkaichi3Decomp-UWP/releases/download/v0.1.39.7/bt3.msix"
       },
       {
         "id": "tenkaichi3decomp-dep",
-        "url": "https://github.com/YTReviveMe/Tenkaichi3Decomp-UWP/releases/download/0.1.39/Microsoft.VCLibs.x64.14.00.appx"
+        "url": "https://github.com/YTReviveMe/Tenkaichi3Decomp-UWP/releases/download/v0.1.39.7/Microsoft.VCLibs.x64.14.00.appx"
       }
     ],
-    "releaseNotesUrl": "https://github.com/YTReviveMe/Tenkaichi3Decomp-UWP/releases/tag/0.1.39",
-    "releaseTag": "0.1.39"
+    "releaseNotesUrl": "https://github.com/YTReviveMe/Tenkaichi3Decomp-UWP/releases/tag/v0.1.39.7",
+    "releaseTag": "v0.1.39.7"
+  },
+  "bt4TagTeamDecomp": {
+    "name": "BT4 Tag Team Decomp",
+    "version": "0.1.40.0",
+    "releaseDate": "2026-12-09",
+    "firstReleaseDate": "2026-11-02",
+    "assets": [
+      {
+        "id": "bt4tagteamdecomp",
+        "url": "https://github.com/YTReviveMe/DBZ-BT4-Tag-Team-Decomp-UWP/releases/download/v0.1.40.0-R4/bt4.msix"
+      },
+      {
+        "id": "bt4tagteamdecomp-dep",
+        "url": "https://github.com/YTReviveMe/DBZ-BT4-Tag-Team-Decomp-UWP/releases/download/v0.1.40.0-R4/Microsoft.VCLibs.x64.14.00.appx"
+      }
+    ],
+    "releaseNotesUrl": "https://github.com/YTReviveMe/DBZ-BT4-Tag-Team-Decomp-UWP/releases/tag/v0.1.40.0-R4",
+    "releaseTag": "v0.1.40.0-R4"
   }
 }
