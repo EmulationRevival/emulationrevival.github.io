@@ -117,17 +117,19 @@
       }
     ]
   },
-  "youtube": {
-    "name": "YouTube",
-    "version": "1.0.19.0",
-    "releaseDate": "2024-10-20",
-    "firstReleaseDate": "2024-10-20",
+  "youtubeRevanced": {
+    "name": "YouTube Revanced",
+    "version": "1.0.35",
+    "releaseDate": "2026-12-11",
+    "firstReleaseDate": "2026-12-11",
     "assets": [
       {
-        "id": "youtube",
-        "url": "https://github.com/EmulationRevival/emulationrevival-downloads/releases/download/youtube-1.0.19.0/YouTube-UWP-1.0.19.0.zip"
+        "id": "youtuberevanced",
+        "url": "https://github.com/RenTulu/YouTube-uwp/releases/download/v1.0.35/YouTubeReVanced-Xbox.zip"
       }
-    ]
+    ],
+    "releaseNotesUrl": "https://github.com/RenTulu/YouTube-uwp/releases/tag/v1.0.35",
+    "releaseTag": "v1.0.35"
   },
   "zune": {
     "name": "Zune",

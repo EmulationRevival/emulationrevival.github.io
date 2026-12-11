@@ -936,11 +936,11 @@
     "category": "Media Apps"
   },
   {
-    "app_id": "youtube",
-    "name": "YouTube",
-    "description": "Online video sharing platform",
-    "img": "/xbox-dev-mode/images/media-apps/youtube.webp",
-    "url": "/xbox-dev-mode/media-apps.html#youtube",
+    "app_id": "youtubeRevanced",
+    "name": "YouTube Revanced",
+    "description": "ReVanced-style YouTube for Xbox Dev Mode",
+    "img": "/xbox-dev-mode/images/media-apps/youtube-revanced.webp",
+    "url": "/xbox-dev-mode/media-apps.html#youtube-revanced",
     "category": "Media Apps"
   },
   {
