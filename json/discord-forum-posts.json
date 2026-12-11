@@ -1,6 +1,6 @@
 {
   "schemaVersion": 1,
-  "updatedAt": "2026-12-10T08:34:27.452Z",
+  "updatedAt": "2026-12-11T18:55:04.352Z",
   "posts": {
     "emulators:retroarch-3ds": {
       "key": "emulators:retroarch-3ds",
@@ -331,7 +331,9 @@
       "appliedTags": [
         "1504526778343882895",
         "1504526807930634251"
-      ]
+      ],
+      "missingFromYaml": true,
+      "missingCheckedAt": "2026-12-11T18:55:04.351Z"
     },
     "media-apps:zune": {
       "key": "media-apps:zune",
@@ -1239,7 +1241,7 @@
       "contentHash": "52f05e480e5be6a2451fb604c728100a87b3d29266d2b88142a52b46e99fd97f",
       "updatedAt": "2026-05-13T20:48:21.009Z",
       "missingFromYaml": true,
-      "missingCheckedAt": "2026-12-10T08:34:27.452Z"
+      "missingCheckedAt": "2026-12-11T18:55:04.351Z"
     },
     "apps:discorduwp": {
       "key": "apps:discorduwp",
@@ -1358,7 +1360,7 @@
         "1504527581423079486"
       ],
       "missingFromYaml": true,
-      "missingCheckedAt": "2026-12-10T08:34:27.452Z"
+      "missingCheckedAt": "2026-12-11T18:55:04.351Z"
     },
     "experimental-apps:hedgephysics": {
       "key": "experimental-apps:hedgephysics",
@@ -1410,7 +1412,7 @@
         "1504527581423079486"
       ],
       "missingFromYaml": true,
-      "missingCheckedAt": "2026-12-10T08:34:27.452Z"
+      "missingCheckedAt": "2026-12-11T18:55:04.352Z"
     },
     "utilities:usb-permissions-tool": {
       "key": "utilities:usb-permissions-tool",
@@ -1918,7 +1920,7 @@
         "1504526316693622844"
       ],
       "missingFromYaml": true,
-      "missingCheckedAt": "2026-12-10T08:34:27.452Z"
+      "missingCheckedAt": "2026-12-11T18:55:04.352Z"
     },
     "ports:warthog": {
       "key": "ports:warthog",
@@ -2062,6 +2064,23 @@
       "updatedAt": "2026-12-10T08:34:27.451Z",
       "appliedTags": [
         "1504526316693622844"
+      ]
+    },
+    "media-apps:youtube-revanced": {
+      "key": "media-apps:youtube-revanced",
+      "productId": "youtube-revanced",
+      "appId": "youtubeRevanced",
+      "title": "YouTube Revanced",
+      "source": "media-apps",
+      "sourceLabel": "Media Apps",
+      "channelId": "1504200343498653978",
+      "threadId": "1581021518924619968",
+      "messageId": "1581021518924619968",
+      "contentHash": "3c583ddabff5ec969df56a35995b457bae7c716b12470b5e4e42ad9b5fb4abc1",
+      "updatedAt": "2026-12-11T18:55:04.346Z",
+      "appliedTags": [
+        "1504526778343882895",
+        "1504526807930634251"
       ]
     }
   }
