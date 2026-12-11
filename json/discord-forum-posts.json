@@ -1,6 +1,6 @@
 {
   "schemaVersion": 1,
-  "updatedAt": "2026-11-02T22:08:51.100Z",
+  "updatedAt": "2026-12-10T08:34:27.452Z",
   "posts": {
     "emulators:retroarch-3ds": {
       "key": "emulators:retroarch-3ds",
@@ -1239,7 +1239,7 @@
       "contentHash": "52f05e480e5be6a2451fb604c728100a87b3d29266d2b88142a52b46e99fd97f",
       "updatedAt": "2026-05-13T20:48:21.009Z",
       "missingFromYaml": true,
-      "missingCheckedAt": "2026-11-02T22:08:51.100Z"
+      "missingCheckedAt": "2026-12-10T08:34:27.452Z"
     },
     "apps:discorduwp": {
       "key": "apps:discorduwp",
@@ -1358,7 +1358,7 @@
         "1504527581423079486"
       ],
       "missingFromYaml": true,
-      "missingCheckedAt": "2026-11-02T22:08:51.100Z"
+      "missingCheckedAt": "2026-12-10T08:34:27.452Z"
     },
     "experimental-apps:hedgephysics": {
       "key": "experimental-apps:hedgephysics",
@@ -1410,7 +1410,7 @@
         "1504527581423079486"
       ],
       "missingFromYaml": true,
-      "missingCheckedAt": "2026-11-02T22:08:51.100Z"
+      "missingCheckedAt": "2026-12-10T08:34:27.452Z"
     },
     "utilities:usb-permissions-tool": {
       "key": "utilities:usb-permissions-tool",
@@ -1918,7 +1918,7 @@
         "1504526316693622844"
       ],
       "missingFromYaml": true,
-      "missingCheckedAt": "2026-11-02T22:08:51.100Z"
+      "missingCheckedAt": "2026-12-10T08:34:27.452Z"
     },
     "ports:warthog": {
       "key": "ports:warthog",
@@ -2044,6 +2044,22 @@
       "messageId": "1566937158848348190",
       "contentHash": "77e200780721fe10486048cc4c6957f668742fe7b6aa266a8d9b59bf9e6b800b",
       "updatedAt": "2026-11-02T22:08:51.098Z",
+      "appliedTags": [
+        "1504526316693622844"
+      ]
+    },
+    "ports:dbz-burst-limit-recomp": {
+      "key": "ports:dbz-burst-limit-recomp",
+      "productId": "dbz-burst-limit-recomp",
+      "appId": "dbzBurstLimitRecomp",
+      "title": "DBZ Burst Limit Recomp",
+      "source": "ports",
+      "sourceLabel": "Game Ports",
+      "channelId": "1504200374716989551",
+      "threadId": "1580502948495229038",
+      "messageId": "1580502948495229038",
+      "contentHash": "60a33c4f9287673a2aff6cb0f776feb6704c7e79a0a46263b347450ff5f394f8",
+      "updatedAt": "2026-12-10T08:34:27.451Z",
       "appliedTags": [
         "1504526316693622844"
       ]
