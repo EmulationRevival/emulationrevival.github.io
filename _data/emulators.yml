@@ -701,3 +701,61 @@
   setup_guide:
     url: "https://github.com/marcelofrau/Ymir#download-and-install"
   tutorial_url: null
+  
+- id: "game-vault"
+  app_id: "gameVault"
+  title: "Game Vault"
+  description: "A USB game launcher for Xbox Series X/S Dev Mode"
+  image: "/xbox-dev-mode/images/emulators/game-vault.webp"
+  alt: "Game Vault Logo"
+  category: "Emulators"
+  page_url: "/xbox-dev-mode/emulators.html#game-vault"
+  preview_url: "/previews/emulators-game-vault.html"
+  compatibility: "Xbox Series S|X"
+  requirements: []
+  features: []
+  contributors:
+    developers:
+      - name: "Skitzelles"
+        github: "https://github.com/skitzellez"
+        donations:
+          - type: "patreon"
+            url: "https://www.patreon.com/cw/Skitzelles"
+    porters: []
+    maintainers: []
+  downloads:
+    - label: "Download"
+      asset_id: "gamevault"
+  source_code_url: "https://github.com/skitzellez/xbox-game-vault"
+  setup_guide:
+    url: "https://gamevault.fyi/guide"
+  tutorial_url: "https://youtu.be/RUV3LXq9abY"
+  
+- id: "xbased"
+  app_id: "xbased"
+  title: "xbased"
+  description: "xbased is an original Xbox emulator for Windows, Linux and Xbox Series X|S"
+  image: "/xbox-dev-mode/images/emulators/xbased.webp"
+  alt: "xbased Logo"
+  category: "Emulators"
+  page_url: "/xbox-dev-mode/emulators.html#xbased"
+  preview_url: "/previews/emulators-xbased.html"
+  compatibility: "Xbox Series S|X"
+  requirements: []
+  features: []
+  contributors:
+    developers:
+      - name: "crazyriddler"
+        github: "https://github.com/crazyriddler"
+        donations:
+          - type: "kofi"
+            url: "https://ko-fi.com/crazyriddler"
+    porters: []
+    maintainers: []
+  downloads:
+    - label: "Download"
+      asset_id: "xbased"
+  source_code_url: "https://github.com/crazyriddler/xbased"
+  setup_guide:
+    url: "https://github.com/crazyriddler/xbased/blob/main/docs/XBOX.md"
+  tutorial_url: "https://youtu.be/Ew9mtPyhKfQ"

@@ -2152,5 +2152,27 @@
         "assetPattern": "Microsoft.VCLibs.x*.appx"
       }
     ]
+  },
+  "gameVault": {
+    "name": "Game Vault",
+    "repo": "skitzellez/xbox-game-vault",
+    "assets": [
+      {
+        "id": "gamevault",
+        "sourceType": "github",
+        "assetPattern": "GameVault-Setup.zip"
+      }
+    ]
+  },
+  "xbased": {
+    "name": "xbased",
+    "repo": "crazyriddler/xbased",
+    "assets": [
+      {
+        "id": "xbased",
+        "sourceType": "github",
+        "assetPattern": "xbased-*-xbox-x64.appx"
+      }
+    ]
   }
 }
