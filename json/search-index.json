@@ -168,6 +168,22 @@
     "category": "Emulators"
   },
   {
+    "app_id": "gameVault",
+    "name": "Game Vault",
+    "description": "A USB game launcher for Xbox Series X/S Dev Mode",
+    "img": "/xbox-dev-mode/images/emulators/game-vault.webp",
+    "url": "/xbox-dev-mode/emulators.html#game-vault",
+    "category": "Emulators"
+  },
+  {
+    "app_id": "xbased",
+    "name": "xbased",
+    "description": "xbased is an original Xbox emulator for Windows, Linux and Xbox Series X|S",
+    "img": "/xbox-dev-mode/images/emulators/xbased.webp",
+    "url": "/xbox-dev-mode/emulators.html#xbased",
+    "category": "Emulators"
+  },
+  {
     "app_id": "castlevania",
     "name": "Castlevania Revamped",
     "description": "The NES classic re-forged into a Metroid-style adventure",
