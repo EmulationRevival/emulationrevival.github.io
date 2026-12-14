@@ -1,6 +1,6 @@
 {
   "schemaVersion": 1,
-  "updatedAt": "2026-12-14T15:05:28.465Z",
+  "updatedAt": "2026-12-14T16:49:14.755Z",
   "posts": {
     "emulators:retroarch-3ds": {
       "key": "emulators:retroarch-3ds",
@@ -333,7 +333,7 @@
         "1504526807930634251"
       ],
       "missingFromYaml": true,
-      "missingCheckedAt": "2026-12-14T15:05:28.464Z"
+      "missingCheckedAt": "2026-12-14T16:49:14.755Z"
     },
     "media-apps:zune": {
       "key": "media-apps:zune",
@@ -1241,7 +1241,7 @@
       "contentHash": "52f05e480e5be6a2451fb604c728100a87b3d29266d2b88142a52b46e99fd97f",
       "updatedAt": "2026-05-13T20:48:21.009Z",
       "missingFromYaml": true,
-      "missingCheckedAt": "2026-12-14T15:05:28.464Z"
+      "missingCheckedAt": "2026-12-14T16:49:14.755Z"
     },
     "apps:discorduwp": {
       "key": "apps:discorduwp",
@@ -1360,7 +1360,7 @@
         "1504527581423079486"
       ],
       "missingFromYaml": true,
-      "missingCheckedAt": "2026-12-14T15:05:28.464Z"
+      "missingCheckedAt": "2026-12-14T16:49:14.755Z"
     },
     "experimental-apps:hedgephysics": {
       "key": "experimental-apps:hedgephysics",
@@ -1412,7 +1412,7 @@
         "1504527581423079486"
       ],
       "missingFromYaml": true,
-      "missingCheckedAt": "2026-12-14T15:05:28.464Z"
+      "missingCheckedAt": "2026-12-14T16:49:14.755Z"
     },
     "utilities:usb-permissions-tool": {
       "key": "utilities:usb-permissions-tool",
@@ -1753,7 +1753,9 @@
       "updatedAt": "2026-07-26T23:43:41.230Z",
       "appliedTags": [
         "1504526316693622844"
-      ]
+      ],
+      "missingFromYaml": true,
+      "missingCheckedAt": "2026-12-14T16:49:14.755Z"
     },
     "utilities:x-files": {
       "key": "utilities:x-files",
@@ -1920,7 +1922,7 @@
         "1504526316693622844"
       ],
       "missingFromYaml": true,
-      "missingCheckedAt": "2026-12-14T15:05:28.465Z"
+      "missingCheckedAt": "2026-12-14T16:49:14.755Z"
     },
     "ports:warthog": {
       "key": "ports:warthog",
@@ -2113,6 +2115,54 @@
       "updatedAt": "2026-12-14T15:05:28.454Z",
       "appliedTags": [
         "1504519186255188199"
+      ]
+    },
+    "ports:sega-rally-championship-1995": {
+      "key": "ports:sega-rally-championship-1995",
+      "productId": "sega-rally-championship-1995",
+      "appId": "segaRallyChampionship1995",
+      "title": "Sega Rally Championship (1995)",
+      "source": "ports",
+      "sourceLabel": "Game Ports",
+      "channelId": "1504200374716989551",
+      "threadId": "1582077014972833842",
+      "messageId": "1582077014972833842",
+      "contentHash": "407871ca9266baa3c10e70b0b04391534f41c070999be3bfbf6f46bd2f0c7885",
+      "updatedAt": "2026-12-14T16:49:14.145Z",
+      "appliedTags": [
+        "1504526316693622844"
+      ]
+    },
+    "ports:scud-race": {
+      "key": "ports:scud-race",
+      "productId": "scud-race",
+      "appId": "scudRace",
+      "title": "Scud Race",
+      "source": "ports",
+      "sourceLabel": "Game Ports",
+      "channelId": "1504200374716989551",
+      "threadId": "1582077016277127280",
+      "messageId": "1582077016277127280",
+      "contentHash": "e1404ed57d9d3af95e7ef968ca67c2a03ddc5b15d8546c14817897e34c44b134",
+      "updatedAt": "2026-12-14T16:49:14.357Z",
+      "appliedTags": [
+        "1504526316693622844"
+      ]
+    },
+    "ports:daytona-usa-2-power-edition": {
+      "key": "ports:daytona-usa-2-power-edition",
+      "productId": "daytona-usa-2-power-edition",
+      "appId": "daytonaUsa2PowerEdition",
+      "title": "Daytona USA 2: Power Edition",
+      "source": "ports",
+      "sourceLabel": "Game Ports",
+      "channelId": "1504200374716989551",
+      "threadId": "1582077017824698490",
+      "messageId": "1582077017824698490",
+      "contentHash": "9d6e6b4d0c7d015c0155bfff85c85df2f65b8a3e65c61fe3ce253164bfdd83ec",
+      "updatedAt": "2026-12-14T16:49:14.754Z",
+      "appliedTags": [
+        "1504526316693622844"
       ]
     }
   }
