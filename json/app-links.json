@@ -1841,19 +1841,19 @@
     "releaseNotesUrl": "https://github.com/caorthann-celt/uhexen2-uwp/releases/tag/v0.1.4.25",
     "releaseTag": "v0.1.4.25"
   },
-  "segaRallyChampionship": {
-    "name": "Sega Rally Championship",
-    "version": "1.0.0",
-    "releaseDate": "2026-07-25",
-    "firstReleaseDate": "2026-07-24",
+  "segaRallyChampionship1995": {
+    "name": "Sega Rally Championship (1995)",
+    "version": "0.0.6",
+    "releaseDate": "2026-12-11",
+    "firstReleaseDate": "2026-12-09",
     "assets": [
       {
         "id": "segarallychampionship",
-        "url": "https://github.com/wanszai/Sega-Rally-Championship-PC-Xbox360-Series-X-/releases/download/1.0.0a/XboxSX-SegaRally1.0.0a.zip"
+        "url": "https://github.com/wanszai/Sega-Rally-Championship-1995/releases/download/0.0.6/SegaRally-XSX-0.0.6.zip"
       }
     ],
-    "releaseNotesUrl": "https://github.com/wanszai/Sega-Rally-Championship-PC-Xbox360-Series-X-/releases/tag/1.0.0a",
-    "releaseTag": "1.0.0a"
+    "releaseNotesUrl": "https://github.com/wanszai/Sega-Rally-Championship-1995/releases/tag/0.0.6",
+    "releaseTag": "0.0.6"
   },
   "xFiles": {
     "name": "X-Files",
@@ -2164,5 +2164,33 @@
     ],
     "releaseNotesUrl": "https://github.com/crazyriddler/xbased/releases/tag/v1.3.6",
     "releaseTag": "v1.3.6"
+  },
+  "scudRace": {
+    "name": "Scud Race",
+    "version": "0.0.17",
+    "releaseDate": "2026-11-07",
+    "firstReleaseDate": "2026-10-30",
+    "assets": [
+      {
+        "id": "scudrace",
+        "url": "https://github.com/wanszai/Scud-Race/releases/download/0.0.17/ScudRace-XSX.zip"
+      }
+    ],
+    "releaseNotesUrl": "https://github.com/wanszai/Scud-Race/releases/tag/0.0.17",
+    "releaseTag": "0.0.17"
+  },
+  "daytonaUsa2PowerEdition": {
+    "name": "Daytona USA 2: Power Edition",
+    "version": "0.0.18",
+    "releaseDate": "2026-12-05",
+    "firstReleaseDate": "2026-11-27",
+    "assets": [
+      {
+        "id": "daytonausa2poweredition",
+        "url": "https://github.com/wanszai/DaytonaUSA2/releases/download/0.0.18/DaytonaUSA2-0.0.18-XSX.zip"
+      }
+    ],
+    "releaseNotesUrl": "https://github.com/wanszai/DaytonaUSA2/releases/tag/0.0.18",
+    "releaseTag": "0.0.18"
   }
 }
