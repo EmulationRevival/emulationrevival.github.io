@@ -2168,34 +2168,32 @@
     url: "https://wiki.sternserv.xyz/docs/ports/uhexen2-guide"
   tutorial_url: null
   
-- id: "sega-rally-championship"
-  app_id: "segaRallyChampionship"
-  title: "Sega Rally Championship"
-  description: "An easy emulation wrapper for Sega Rally Championship with quality-of-life improvements"
+- id: "sega-rally-championship-1995"
+  app_id: "segaRallyChampionship1995"
+  title: "Sega Rally Championship (1995)"
+  description: "A native port of the original 1995 Sega Model 2 arcade classic, bringing Sega Rally Championship to modern hardware with a range of quality-of-life improvements while preserving the spirit and feel of the original arcade experience"
   image: "/xbox-dev-mode/images/game-ports/sega-rally-championship.webp"
   alt: "Sega Rally Championship Logo"
   category: "Ports"
-  page_url: "/xbox-dev-mode/ports.html#sega-rally-championship"
-  preview_url: "/previews/ports-sega-rally-championship.html"
+  page_url: "/xbox-dev-mode/ports.html#sega-rally-championship-1995"
+  preview_url: "/previews/ports-sega-rally-championship-1995.html"
   compatibility: "Xbox Series S|X"
   requirements:
-    - "srallyc.zip – Sega Rally Championship (Twin/DX, Rev C)"
+    - "srallyc.zip"
   features: []
   contributors:
     developers:
-      - name: "Sega"
-        donations: []
-    porters:
       - name: "Wans Zai"
         github: "https://github.com/wanszai"
         donations:
           - type: "kofi"
             url: "https://ko-fi.com/wanszai"
+    porters: []
     maintainers: []
   downloads:
     - label: "Download"
       asset_id: "segarallychampionship"
-  source_code_url: "https://github.com/wanszai/Sega-Rally-Championship-PC-Xbox360-Series-X-"
+  source_code_url: "https://github.com/wanszai/Sega-Rally-Championship-1995"
   setup_guide:
     url: "https://wiki.sternserv.xyz/docs/ports/sega-rally-championship-guide"
   tutorial_url: null
@@ -2541,5 +2539,68 @@
       asset_id: "dbzburstlimitrecomp-dep"
   source_code_url: "https://github.com/YTReviveMe/DBZ-Burst-Limit-Recompiled-uwp"
   setup_guide:
-    url: "https://wiki.sternserv.xyz/docs/ports/burst-limit-recompiled-uwp-guide"  
+    url: "https://wiki.sternserv.xyz/docs/ports/burst-limit-recompiled-uwp-guide"
+  tutorial_url: null
+  
+- id: "scud-race"
+  app_id: "scudRace"
+  title: "Scud Race"
+  description: "An easy way to play the classic Sega Scud Race, with quality-of-life upgrades that retain the original spirit and feel"
+  image: "/xbox-dev-mode/images/game-ports/scud-race.webp"
+  alt: "Scud Race Logo"
+  category: "Ports"
+  page_url: "/xbox-dev-mode/ports.html#scud-race"
+  preview_url: "/previews/ports-scud-race.html"
+  compatibility: "Xbox Series S|X"
+  requirements:
+    - "scud.zip"
+    - "dayto2pe.zip (Optional)"
+  features: []
+  contributors:
+    developers:
+      - name: "Wans Zai"
+        github: "https://github.com/wanszai"
+        donations:
+          - type: "kofi"
+            url: "https://ko-fi.com/wanszai"
+    porters: []
+    maintainers: []
+  downloads:
+    - label: "Download"
+      asset_id: "scudrace"
+  source_code_url: "https://github.com/wanszai/Scud-Race"
+  setup_guide:
+    url: "https://wiki.sternserv.xyz/docs/ports/scud-race-guide"
+  tutorial_url: null
+  
+- id: "daytona-usa-2-power-edition"
+  app_id: "daytonaUsa2PowerEdition"
+  title: "Daytona USA 2: Power Edition"
+  description: "Daytona USA 2: Power Edition brings Sega's classic Model 3 arcade racer to modern hardware, with enhanced resolutions, widescreen support, online multiplayer and modern steering-wheel compatibility"
+  image: "/xbox-dev-mode/images/game-ports/daytona-usa-2-power-edition.webp"
+  alt: "Daytona USA 2: Power Edition Logo"
+  category: "Ports"
+  page_url: "/xbox-dev-mode/ports.html#daytona-usa-2-power-edition"
+  preview_url: "/previews/ports-daytona-usa-2-power-edition.html"
+  compatibility: "Xbox Series S|X"
+  requirements:
+    - "dayto2pe.zip"
+    - "daytona2.zip (Optional)"
+    - "scud.zip (Optional)"
+  features: []
+  contributors:
+    developers:
+      - name: "Wans Zai"
+        github: "https://github.com/wanszai"
+        donations:
+          - type: "kofi"
+            url: "https://ko-fi.com/wanszai"
+    porters: []
+    maintainers: []
+  downloads:
+    - label: "Download"
+      asset_id: "daytonausa2poweredition"
+  source_code_url: "https://github.com/wanszai/DaytonaUSA2"
+  setup_guide:
+    url: "https://wiki.sternserv.xyz/docs/ports/daytona-usa-2-power-edition-guide"
   tutorial_url: null

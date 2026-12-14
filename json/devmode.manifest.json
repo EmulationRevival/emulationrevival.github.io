@@ -1901,14 +1901,14 @@
       }
     ]
   },
-  "segaRallyChampionship": {
-    "name": "Sega Rally Championship",
-    "repo": "wanszai/Sega-Rally-Championship-PC-Xbox360-Series-X-",
+  "segaRallyChampionship1995": {
+    "name": "Sega Rally Championship (1995)",
+    "repo": "wanszai/Sega-Rally-Championship-1995",
     "assets": [
       {
         "id": "segarallychampionship",
         "sourceType": "github",
-        "assetPattern": "XboxSX-SegaRally*a.zip"
+        "assetPattern": "SegaRally-XSX-*.zip"
       }
     ]
   },
@@ -2172,6 +2172,28 @@
         "id": "xbased",
         "sourceType": "github",
         "assetPattern": "xbased-*-xbox-x64.appx"
+      }
+    ]
+  },
+  "scudRace": {
+    "name": "Scud Race",
+    "repo": "wanszai/Scud-Race",
+    "assets": [
+      {
+        "id": "scudrace",
+        "sourceType": "github",
+        "assetPattern": "ScudRace-XSX.zip"
+      }
+    ]
+  },
+  "daytonaUsa2PowerEdition": {
+    "name": "Daytona USA 2: Power Edition",
+    "repo": "wanszai/DaytonaUSA2",
+    "assets": [
+      {
+        "id": "daytonausa2poweredition",
+        "sourceType": "github",
+        "assetPattern": "DaytonaUSA2-*-XSX.zip"
       }
     ]
   }
