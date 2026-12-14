@@ -1,6 +1,6 @@
 {
   "schemaVersion": 1,
-  "updatedAt": "2026-12-11T18:55:04.352Z",
+  "updatedAt": "2026-12-14T15:05:28.465Z",
   "posts": {
     "emulators:retroarch-3ds": {
       "key": "emulators:retroarch-3ds",
@@ -333,7 +333,7 @@
         "1504526807930634251"
       ],
       "missingFromYaml": true,
-      "missingCheckedAt": "2026-12-11T18:55:04.351Z"
+      "missingCheckedAt": "2026-12-14T15:05:28.464Z"
     },
     "media-apps:zune": {
       "key": "media-apps:zune",
@@ -1241,7 +1241,7 @@
       "contentHash": "52f05e480e5be6a2451fb604c728100a87b3d29266d2b88142a52b46e99fd97f",
       "updatedAt": "2026-05-13T20:48:21.009Z",
       "missingFromYaml": true,
-      "missingCheckedAt": "2026-12-11T18:55:04.351Z"
+      "missingCheckedAt": "2026-12-14T15:05:28.464Z"
     },
     "apps:discorduwp": {
       "key": "apps:discorduwp",
@@ -1360,7 +1360,7 @@
         "1504527581423079486"
       ],
       "missingFromYaml": true,
-      "missingCheckedAt": "2026-12-11T18:55:04.351Z"
+      "missingCheckedAt": "2026-12-14T15:05:28.464Z"
     },
     "experimental-apps:hedgephysics": {
       "key": "experimental-apps:hedgephysics",
@@ -1412,7 +1412,7 @@
         "1504527581423079486"
       ],
       "missingFromYaml": true,
-      "missingCheckedAt": "2026-12-11T18:55:04.352Z"
+      "missingCheckedAt": "2026-12-14T15:05:28.464Z"
     },
     "utilities:usb-permissions-tool": {
       "key": "utilities:usb-permissions-tool",
@@ -1920,7 +1920,7 @@
         "1504526316693622844"
       ],
       "missingFromYaml": true,
-      "missingCheckedAt": "2026-12-11T18:55:04.352Z"
+      "missingCheckedAt": "2026-12-14T15:05:28.465Z"
     },
     "ports:warthog": {
       "key": "ports:warthog",
@@ -2081,6 +2081,38 @@
       "appliedTags": [
         "1504526778343882895",
         "1504526807930634251"
+      ]
+    },
+    "emulators:game-vault": {
+      "key": "emulators:game-vault",
+      "productId": "game-vault",
+      "appId": "gameVault",
+      "title": "Game Vault",
+      "source": "emulators",
+      "sourceLabel": "Emulators",
+      "channelId": "1504200314964672634",
+      "threadId": "1582050899185115281",
+      "messageId": "1582050899185115281",
+      "contentHash": "660020ae9ddca4210cd2c0e15cabb1ded6bd6d5d1442fff8d182affad0b46643",
+      "updatedAt": "2026-12-14T15:05:27.987Z",
+      "appliedTags": [
+        "1504519186255188199"
+      ]
+    },
+    "emulators:xbased": {
+      "key": "emulators:xbased",
+      "productId": "xbased",
+      "appId": "xbased",
+      "title": "xbased",
+      "source": "emulators",
+      "sourceLabel": "Emulators",
+      "channelId": "1504200314964672634",
+      "threadId": "1582050902695739462",
+      "messageId": "1582050902695739462",
+      "contentHash": "9823a1ee03e22013033b91c4cf2d29c80f7a5e5361b4f93fe21eaeda602512ac",
+      "updatedAt": "2026-12-14T15:05:28.454Z",
+      "appliedTags": [
+        "1504519186255188199"
       ]
     }
   }
