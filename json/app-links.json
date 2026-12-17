@@ -2139,17 +2139,17 @@
   },
   "gameVault": {
     "name": "Game Vault",
-    "version": "0.16.1.3215",
-    "releaseDate": "2026-12-16",
+    "version": "0.16.1.3291",
+    "releaseDate": "2026-12-17",
     "firstReleaseDate": "2026-10-22",
     "assets": [
       {
         "id": "gamevault",
-        "url": "https://github.com/skitzellez/xbox-game-vault/releases/download/v0.16.1.3215/GameVault-Setup.zip"
+        "url": "https://github.com/skitzellez/xbox-game-vault/releases/download/v0.16.1.3291/GameVault-Setup.zip"
       }
     ],
-    "releaseNotesUrl": "https://github.com/skitzellez/xbox-game-vault/releases/tag/v0.16.1.3215",
-    "releaseTag": "v0.16.1.3215"
+    "releaseNotesUrl": "https://github.com/skitzellez/xbox-game-vault/releases/tag/v0.16.1.3291",
+    "releaseTag": "v0.16.1.3291"
   },
   "xbased": {
     "name": "xbased",
