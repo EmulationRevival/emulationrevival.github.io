@@ -121,13 +121,20 @@
       - name: "Aerisarn"
         github: "https://github.com/aerisarn"
         donations: []
-    maintainers: []
+    maintainers:
+      - name: "Worleydl"
+        github: "https://github.com/worleydl"
+        donations:
+          - type: "kofi"
+            url: "https://ko-fi.com/worleydl"
   downloads:
     - label: "GZDoom"
       asset_id: "gzdoom"
+    - label: "Dependency File"
+      asset_id: "gzdoom-dep"
     - label: "Browse Prebuilt Mods"
       asset_id: "gzdoom-mods"
-  source_code_url: "https://github.com/aerisarn/gzdoom-uwp"
+  source_code_url: "https://github.com/uwp-ports/gzdoom-uwp"
   setup_guide:
     url: "https://wiki.sternserv.xyz/docs/ports/gzdoom-guide"
   tutorial_url: "https://youtu.be/M1LX8MifJhM"

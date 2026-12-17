@@ -413,12 +413,17 @@
   },
   "gzdoom": {
     "name": "GZDoom",
-    "repo": "aerisarn/gzdoom-uwp",
+    "repo": "uwp-ports/gzdoom-uwp",
     "assets": [
       {
         "id": "gzdoom",
         "sourceType": "github",
         "assetPattern": "zdoom_*_x64.msixbundle"
+      },
+      {
+        "id": "gzdoom-dep",
+        "sourceType": "github",
+        "assetPattern": "Microsoft.VCLibs.x*.appx"
       },
       {
         "id": "gzdoom-mods",
