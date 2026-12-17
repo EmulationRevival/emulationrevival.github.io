@@ -451,12 +451,12 @@
   inset-block-start: 1px;
   display: block;
   line-height: 1;
-  filter: brightness(0);
+  filter: grayscale(1) brightness(0);
 }
 
 [data-theme="dark"] .theme-toggle-btn::after {
   content: "☀️";
-  filter: brightness(100);
+  filter: grayscale(1) brightness(0) invert(1);
 }
 
 @media (min-width: 992px) {
