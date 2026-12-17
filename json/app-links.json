@@ -329,21 +329,25 @@
   },
   "gzdoom": {
     "name": "GZDoom",
-    "version": "1.0.7.0",
-    "releaseDate": "2024-04-05",
-    "firstReleaseDate": "2024-04-03",
+    "version": "4.14.2.0",
+    "releaseDate": "2026-12-17",
+    "firstReleaseDate": "2026-12-17",
     "assets": [
       {
         "id": "gzdoom",
-        "url": "https://github.com/aerisarn/gzdoom-uwp/releases/download/1.0.7/zdoom_1.0.7.0_x64.msixbundle"
+        "url": "https://github.com/uwp-ports/gzdoom-uwp/releases/download/g4.14.2/zdoom_4.14.2.0_x64.msixbundle"
+      },
+      {
+        "id": "gzdoom-dep",
+        "url": "https://github.com/uwp-ports/gzdoom-uwp/releases/download/g4.14.2/Microsoft.VCLibs.x64.14.00.appx"
       },
       {
         "id": "gzdoom-mods",
         "url": "/xbox-dev-mode/emulators/gzdoom/prebuilt-mods.html"
       }
     ],
-    "releaseNotesUrl": "https://github.com/aerisarn/gzdoom-uwp/releases/tag/1.0.7",
-    "releaseTag": "1.0.7"
+    "releaseNotesUrl": "https://github.com/uwp-ports/gzdoom-uwp/releases/tag/g4.14.2",
+    "releaseTag": "g4.14.2"
   },
   "raze": {
     "name": "Raze",
