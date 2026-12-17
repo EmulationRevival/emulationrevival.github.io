@@ -720,11 +720,11 @@
     "category": "Ports"
   },
   {
-    "app_id": "segaRallyChampionship",
-    "name": "Sega Rally Championship",
-    "description": "An easy emulation wrapper for Sega Rally Championship with quality-of-life improvements",
+    "app_id": "segaRallyChampionship1995",
+    "name": "Sega Rally Championship (1995)",
+    "description": "A native port of the original 1995 Sega Model 2 arcade classic, bringing Sega Rally Championship to modern hardware with a range of quality-of-life improvements while preserving the spirit and feel of the original arcade experience",
     "img": "/xbox-dev-mode/images/game-ports/sega-rally-championship.webp",
-    "url": "/xbox-dev-mode/ports.html#sega-rally-championship",
+    "url": "/xbox-dev-mode/ports.html#sega-rally-championship-1995",
     "category": "Ports"
   },
   {
@@ -805,6 +805,22 @@
     "description": "Dragon Ball Z: Burst Limit Recompiled - native UWP port via ReXGlue static recompilation",
     "img": "/xbox-dev-mode/images/game-ports/dbz-burst-limit-recomp.webp",
     "url": "/xbox-dev-mode/ports.html#dbz-burst-limit-recomp",
+    "category": "Ports"
+  },
+  {
+    "app_id": "scudRace",
+    "name": "Scud Race",
+    "description": "An easy way to play the classic Sega Scud Race, with quality-of-life upgrades that retain the original spirit and feel",
+    "img": "/xbox-dev-mode/images/game-ports/scud-race.webp",
+    "url": "/xbox-dev-mode/ports.html#scud-race",
+    "category": "Ports"
+  },
+  {
+    "app_id": "daytonaUsa2PowerEdition",
+    "name": "Daytona USA 2: Power Edition",
+    "description": "Daytona USA 2: Power Edition brings Sega's classic Model 3 arcade racer to modern hardware, with enhanced resolutions, widescreen support, online multiplayer and modern steering-wheel compatibility",
+    "img": "/xbox-dev-mode/images/game-ports/daytona-usa-2-power-edition.webp",
+    "url": "/xbox-dev-mode/ports.html#daytona-usa-2-power-edition",
     "category": "Ports"
   },
   {
