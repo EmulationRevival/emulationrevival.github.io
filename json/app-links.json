@@ -1875,17 +1875,17 @@
   },
   "gen1recomp": {
     "name": "Gen1Recomp",
-    "version": "0.4.18",
-    "releaseDate": "2026-12-17",
+    "version": "0.4.20",
+    "releaseDate": "2026-12-21",
     "firstReleaseDate": "2026-07-18",
     "assets": [
       {
         "id": "gen1recomp",
-        "url": "https://github.com/bryanthaboi/gen1recomp/releases/download/v0.4.18/gen1recomp-0.4.18-xbox-uwp.zip"
+        "url": "https://github.com/bryanthaboi/gen1recomp/releases/download/v0.4.20/gen1recomp-0.4.20-xbox-uwp.zip"
       }
     ],
-    "releaseNotesUrl": "https://github.com/bryanthaboi/gen1recomp/releases/tag/v0.4.18",
-    "releaseTag": "v0.4.18"
+    "releaseNotesUrl": "https://github.com/bryanthaboi/gen1recomp/releases/tag/v0.4.20",
+    "releaseTag": "v0.4.20"
   },
   "syphonFilter": {
     "name": "Syphon Filter",
@@ -2143,31 +2143,31 @@
   },
   "gameVault": {
     "name": "Game Vault",
-    "version": "0.16.1.3560",
-    "releaseDate": "2026-12-20",
+    "version": "0.16.1.3570",
+    "releaseDate": "2026-12-21",
     "firstReleaseDate": "2026-10-22",
     "assets": [
       {
         "id": "gamevault",
-        "url": "https://github.com/skitzellez/xbox-game-vault/releases/download/v0.16.1.3560/GameVault-Setup.zip"
+        "url": "https://github.com/skitzellez/xbox-game-vault/releases/download/v0.16.1.3570/GameVault-Setup.zip"
       }
     ],
-    "releaseNotesUrl": "https://github.com/skitzellez/xbox-game-vault/releases/tag/v0.16.1.3560",
-    "releaseTag": "v0.16.1.3560"
+    "releaseNotesUrl": "https://github.com/skitzellez/xbox-game-vault/releases/tag/v0.16.1.3570",
+    "releaseTag": "v0.16.1.3570"
   },
   "xbased": {
     "name": "xbased",
-    "version": "1.4.4",
+    "version": "1.4.5",
     "releaseDate": "2026-12-21",
     "firstReleaseDate": "2026-11-03",
     "assets": [
       {
         "id": "xbased",
-        "url": "https://github.com/crazyriddler/xbased/releases/download/v1.4.4/xbased-1.4.4-xbox-x64.appx"
+        "url": "https://github.com/crazyriddler/xbased/releases/download/v1.4.5/xbased-1.4.5-xbox-x64.appx"
       }
     ],
-    "releaseNotesUrl": "https://github.com/crazyriddler/xbased/releases/tag/v1.4.4",
-    "releaseTag": "v1.4.4"
+    "releaseNotesUrl": "https://github.com/crazyriddler/xbased/releases/tag/v1.4.5",
+    "releaseTag": "v1.4.5"
   },
   "scudRace": {
     "name": "Scud Race",
