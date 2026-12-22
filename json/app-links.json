@@ -241,17 +241,17 @@
   },
   "ppsspp": {
     "name": "PPSSPP",
-    "version": "2.0.1",
-    "releaseDate": "2026-12-16",
+    "version": "2.0.2",
+    "releaseDate": "2026-12-22",
     "firstReleaseDate": "2014-02-15",
     "assets": [
       {
         "id": "ppsspp",
-        "url": "https://www.ppsspp.org/files/2_0_1/ppsspp_uwp.zip"
+        "url": "https://www.ppsspp.org/files/2_0_2/ppsspp_uwp.zip"
       }
     ],
-    "releaseNotesUrl": "https://github.com/hrydgard/ppsspp/releases/tag/v2.0.1",
-    "releaseTag": "v2.0.1"
+    "releaseNotesUrl": "https://github.com/hrydgard/ppsspp/releases/tag/v2.0.2",
+    "releaseTag": "v2.0.2"
   },
   "supermodel": {
     "name": "Supermodel",
@@ -2157,17 +2157,17 @@
   },
   "xbased": {
     "name": "xbased",
-    "version": "1.4.5",
-    "releaseDate": "2026-12-21",
+    "version": "1.4.6",
+    "releaseDate": "2026-12-22",
     "firstReleaseDate": "2026-11-03",
     "assets": [
       {
         "id": "xbased",
-        "url": "https://github.com/crazyriddler/xbased/releases/download/v1.4.5/xbased-1.4.5-xbox-x64.appx"
+        "url": "https://github.com/crazyriddler/xbased/releases/download/v1.4.6/xbased-1.4.6-xbox-x64.appx"
       }
     ],
-    "releaseNotesUrl": "https://github.com/crazyriddler/xbased/releases/tag/v1.4.5",
-    "releaseTag": "v1.4.5"
+    "releaseNotesUrl": "https://github.com/crazyriddler/xbased/releases/tag/v1.4.6",
+    "releaseTag": "v1.4.6"
   },
   "scudRace": {
     "name": "Scud Race",
