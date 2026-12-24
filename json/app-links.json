@@ -119,17 +119,17 @@
   },
   "youtubeRevanced": {
     "name": "YouTube Revanced",
-    "version": "1.0.47",
-    "releaseDate": "2026-12-16",
+    "version": "1.0.48",
+    "releaseDate": "2026-12-18",
     "firstReleaseDate": "2026-12-11",
     "assets": [
       {
         "id": "youtuberevanced",
-        "url": "https://github.com/RenTulu/YouTube-uwp/releases/download/v1.0.47/YouTubeReVanced-Xbox.zip"
+        "url": "https://github.com/RenTulu/YouTube-uwp/releases/download/v1.0.48/YouTubeReVanced-Xbox.zip"
       }
     ],
-    "releaseNotesUrl": "https://github.com/RenTulu/YouTube-uwp/releases/tag/v1.0.47",
-    "releaseTag": "v1.0.47"
+    "releaseNotesUrl": "https://github.com/RenTulu/YouTube-uwp/releases/tag/v1.0.48",
+    "releaseTag": "v1.0.48"
   },
   "zune": {
     "name": "Zune",
@@ -241,17 +241,17 @@
   },
   "ppsspp": {
     "name": "PPSSPP",
-    "version": "2.0.1",
-    "releaseDate": "2026-12-16",
+    "version": "2.0.2",
+    "releaseDate": "2026-12-22",
     "firstReleaseDate": "2014-02-15",
     "assets": [
       {
         "id": "ppsspp",
-        "url": "https://www.ppsspp.org/files/2_0_1/ppsspp_uwp.zip"
+        "url": "https://www.ppsspp.org/files/2_0_2/ppsspp_uwp.zip"
       }
     ],
-    "releaseNotesUrl": "https://github.com/hrydgard/ppsspp/releases/tag/v2.0.1",
-    "releaseTag": "v2.0.1"
+    "releaseNotesUrl": "https://github.com/hrydgard/ppsspp/releases/tag/v2.0.2",
+    "releaseTag": "v2.0.2"
   },
   "supermodel": {
     "name": "Supermodel",
@@ -329,21 +329,25 @@
   },
   "gzdoom": {
     "name": "GZDoom",
-    "version": "1.0.7.0",
-    "releaseDate": "2024-04-05",
-    "firstReleaseDate": "2024-04-03",
+    "version": "4.14.2",
+    "releaseDate": "2026-12-17",
+    "firstReleaseDate": "2026-12-17",
     "assets": [
       {
         "id": "gzdoom",
-        "url": "https://github.com/aerisarn/gzdoom-uwp/releases/download/1.0.7/zdoom_1.0.7.0_x64.msixbundle"
+        "url": "https://github.com/uwp-ports/gzdoom-uwp/releases/download/g4.14.2b/zdoom_4.14.2b.0_x64.msixbundle"
+      },
+      {
+        "id": "gzdoom-dep",
+        "url": "https://github.com/uwp-ports/gzdoom-uwp/releases/download/g4.14.2b/Microsoft.VCLibs.x64.14.00.appx"
       },
       {
         "id": "gzdoom-mods",
         "url": "/xbox-dev-mode/emulators/gzdoom/prebuilt-mods.html"
       }
     ],
-    "releaseNotesUrl": "https://github.com/aerisarn/gzdoom-uwp/releases/tag/1.0.7",
-    "releaseTag": "1.0.7"
+    "releaseNotesUrl": "https://github.com/uwp-ports/gzdoom-uwp/releases/tag/g4.14.2b",
+    "releaseTag": "g4.14.2b"
   },
   "raze": {
     "name": "Raze",
@@ -1871,17 +1875,17 @@
   },
   "gen1recomp": {
     "name": "Gen1Recomp",
-    "version": "0.4.16",
-    "releaseDate": "2026-12-16",
+    "version": "0.4.20",
+    "releaseDate": "2026-12-21",
     "firstReleaseDate": "2026-07-18",
     "assets": [
       {
         "id": "gen1recomp",
-        "url": "https://github.com/bryanthaboi/gen1recomp/releases/download/v0.4.16/gen1recomp-0.4.16-xbox-uwp.zip"
+        "url": "https://github.com/bryanthaboi/gen1recomp/releases/download/v0.4.20/gen1recomp-0.4.20-xbox-uwp.zip"
       }
     ],
-    "releaseNotesUrl": "https://github.com/bryanthaboi/gen1recomp/releases/tag/v0.4.16",
-    "releaseTag": "v0.4.16"
+    "releaseNotesUrl": "https://github.com/bryanthaboi/gen1recomp/releases/tag/v0.4.20",
+    "releaseTag": "v0.4.20"
   },
   "syphonFilter": {
     "name": "Syphon Filter",
@@ -2139,31 +2143,31 @@
   },
   "gameVault": {
     "name": "Game Vault",
-    "version": "0.16.1.3291",
-    "releaseDate": "2026-12-17",
+    "version": "0.16.1.3930",
+    "releaseDate": "2026-12-24",
     "firstReleaseDate": "2026-10-22",
     "assets": [
       {
         "id": "gamevault",
-        "url": "https://github.com/skitzellez/xbox-game-vault/releases/download/v0.16.1.3291/GameVault-Setup.zip"
+        "url": "https://github.com/skitzellez/xbox-game-vault/releases/download/v0.16.1.3930/GameVault-Setup.zip"
       }
     ],
-    "releaseNotesUrl": "https://github.com/skitzellez/xbox-game-vault/releases/tag/v0.16.1.3291",
-    "releaseTag": "v0.16.1.3291"
+    "releaseNotesUrl": "https://github.com/skitzellez/xbox-game-vault/releases/tag/v0.16.1.3930",
+    "releaseTag": "v0.16.1.3930"
   },
   "xbased": {
     "name": "xbased",
-    "version": "1.3.9",
-    "releaseDate": "2026-12-16",
+    "version": "1.4.7",
+    "releaseDate": "2026-12-23",
     "firstReleaseDate": "2026-11-03",
     "assets": [
       {
         "id": "xbased",
-        "url": "https://github.com/crazyriddler/xbased/releases/download/v1.3.9/xbased-1.3.9-xbox-x64.appx"
+        "url": "https://github.com/crazyriddler/xbased/releases/download/v1.4.7/xbased-1.4.7-xbox-x64.appx"
       }
     ],
-    "releaseNotesUrl": "https://github.com/crazyriddler/xbased/releases/tag/v1.3.9",
-    "releaseTag": "v1.3.9"
+    "releaseNotesUrl": "https://github.com/crazyriddler/xbased/releases/tag/v1.4.7",
+    "releaseTag": "v1.4.7"
   },
   "scudRace": {
     "name": "Scud Race",
