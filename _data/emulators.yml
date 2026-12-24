@@ -766,3 +766,38 @@
   setup_guide:
     url: "https://github.com/crazyriddler/xbased/blob/main/docs/XBOX.md"
   tutorial_url: "https://youtu.be/Ew9mtPyhKfQ"
+  
+- id: "swanstation-uwp"
+  app_id: "swanstationUwp"
+  title: "SwanStation UWP"
+  description: "SwanStation (PlayStation 1 emulator) port to UWP"
+  image: "/xbox-dev-mode/images/emulators/swanstation-uwp.webp"
+  alt: "SwanStation UWP Logo"
+  category: "Emulators"
+  page_url: "/xbox-dev-mode/emulators.html#swanstation-uwp"
+  preview_url: "/previews/emulators-swanstation-uwp.html"
+  compatibility: "Xbox Series S|X"
+  requirements:
+    - "Playstation 1 games"
+    - "Bios files (Optional)"
+  features:
+    - "HD resolution"
+    - "60FPS"
+  contributors:
+    developers:
+      - name: "AngelXex"
+        github: "https://github.com/darkxex"
+        donations:
+          - type: "buymeacoffee"
+            url: "https://buymeacoffee.com/angelxex"
+    porters: []
+    maintainers: []
+  downloads:
+    - label: "SwanStation UWP"
+      asset_id: "swanstationuwp"
+    - label: "Dependency File"
+      asset_id: "swanstationuwp-dep"
+  source_code_url: "https://github.com/darkxex/SwanStationUWP"
+  setup_guide:
+    url: "https://github.com/darkxex/SwanStationUWP#getting-started"
+  tutorial_url: null

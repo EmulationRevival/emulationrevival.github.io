@@ -2604,3 +2604,71 @@
   setup_guide:
     url: "https://wiki.sternserv.xyz/docs/ports/daytona-usa-2-power-edition-guide"
   tutorial_url: null
+  
+- id: "crispy-doom"
+  app_id: "crispyDoom"
+  title: "Crispy Doom"
+  description: "Crispy Doom is a limit-removing enhanced-resolution Doom source port based on Chocolate Doom"
+  image: "/xbox-dev-mode/images/game-ports/crispy-doom.webp"
+  alt: "Crispy Doom Logo"
+  category: "Ports"
+  page_url: "/xbox-dev-mode/ports.html#crispy-doom"
+  preview_url: "/previews/ports-crispy-doom.html"
+  compatibility: "Xbox Series S|X"
+  requirements:
+    - "Doom wad files"
+  features: []
+  contributors:
+    developers:
+      - name: "Fabian Greffrath"
+        github: "https://github.com/fabiangreffrath"
+        donations: []
+    porters:
+      - name: "Worleydl"
+        github: "https://github.com/worleydl"
+        donations:
+          - type: "kofi"
+            url: "https://ko-fi.com/worleydl"
+    maintainers: []
+  downloads:
+    - label: "Crispy Doom"
+      asset_id: "crispydoom"
+    - label: "Dependency File"
+      asset_id: "crispydoom-dep"
+  source_code_url: "https://github.com/uwp-ports/crispy-doom-uwp"
+  setup_guide: null
+  tutorial_url: null
+  
+- id: "helion"
+  app_id: "helion"
+  title: "Helion"
+  description: "A modern fast paced Doom FPS engine"
+  image: "/xbox-dev-mode/images/game-ports/helion.webp"
+  alt: "Helion Logo"
+  category: "Ports"
+  page_url: "/xbox-dev-mode/ports.html#helion"
+  preview_url: "/previews/ports-helion.html"
+  compatibility: "Xbox Series S|X"
+  requirements:
+    - "Doom wad files"
+  features: []
+  contributors:
+    developers:
+      - name: "Helion-Engine"
+        github: "https://github.com/Helion-Engine"
+        donations: []
+    porters:
+      - name: "Worleydl"
+        github: "https://github.com/worleydl"
+        donations:
+          - type: "kofi"
+            url: "https://ko-fi.com/worleydl"
+    maintainers: []
+  downloads:
+    - label: "Helion"
+      asset_id: "helion"
+    - label: "Dependency File"
+      asset_id: "helion-dep"
+  source_code_url: "https://github.com/uwp-ports/Helion-uwp"
+  setup_guide: null
+  tutorial_url: null

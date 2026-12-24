@@ -2201,5 +2201,53 @@
         "assetPattern": "DaytonaUSA2-*-XSX.zip"
       }
     ]
+  },
+  "crispyDoom": {
+    "name": "Crispy Doom",
+    "repo": "uwp-ports/crispy-doom-uwp",
+    "assets": [
+      {
+        "id": "crispydoom",
+        "sourceType": "github",
+        "assetPattern": "crispy-doom_*_x64.msixbundle"
+      },
+      {
+        "id": "crispydoom-dep",
+        "sourceType": "github",
+        "assetPattern": "Microsoft.VCLibs.x*.appx"
+      }
+    ]
+  },
+  "helion": {
+    "name": "Helion",
+    "repo": "uwp-ports/Helion-uwp",
+    "assets": [
+      {
+        "id": "helion",
+        "sourceType": "github",
+        "assetPattern": "helion-uwp_v*_x64.msix"
+      },
+      {
+        "id": "helion-dep",
+        "sourceType": "github",
+        "assetPattern": "Microsoft.VCLibs.x*.appx"
+      }
+    ]
+  },
+  "swanstationUwp": {
+    "name": "SwanStation UWP",
+    "repo": "darkxex/SwanStationUWP",
+    "assets": [
+      {
+        "id": "swanstationuwp",
+        "sourceType": "github",
+        "assetPattern": "SwanStationXbox_*_x64.msix"
+      },
+      {
+        "id": "swanstationuwp-dep",
+        "sourceType": "github",
+        "assetPattern": "Microsoft.VCLibs.x*.appx"
+      }
+    ]
   }
 }
