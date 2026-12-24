@@ -2143,17 +2143,17 @@
   },
   "gameVault": {
     "name": "Game Vault",
-    "version": "0.16.1.3930",
+    "version": "0.16.1.3940",
     "releaseDate": "2026-12-24",
     "firstReleaseDate": "2026-10-22",
     "assets": [
       {
         "id": "gamevault",
-        "url": "https://github.com/skitzellez/xbox-game-vault/releases/download/v0.16.1.3930/GameVault-Setup.zip"
+        "url": "https://github.com/skitzellez/xbox-game-vault/releases/download/v0.16.1.3940/GameVault-Setup.zip"
       }
     ],
-    "releaseNotesUrl": "https://github.com/skitzellez/xbox-game-vault/releases/tag/v0.16.1.3930",
-    "releaseTag": "v0.16.1.3930"
+    "releaseNotesUrl": "https://github.com/skitzellez/xbox-game-vault/releases/tag/v0.16.1.3940",
+    "releaseTag": "v0.16.1.3940"
   },
   "xbased": {
     "name": "xbased",
@@ -2196,5 +2196,59 @@
     ],
     "releaseNotesUrl": "https://github.com/wanszai/DaytonaUSA2/releases/tag/0.0.18",
     "releaseTag": "0.0.18"
+  },
+  "crispyDoom": {
+    "name": "Crispy Doom",
+    "version": "7.2.0.0",
+    "releaseDate": "2026-12-23",
+    "firstReleaseDate": "2026-12-23",
+    "assets": [
+      {
+        "id": "crispydoom",
+        "url": "https://github.com/uwp-ports/crispy-doom-uwp/releases/download/release-uwp-7.2/crispy-doom_7.2.0.0_x64.msixbundle"
+      },
+      {
+        "id": "crispydoom-dep",
+        "url": "https://github.com/uwp-ports/crispy-doom-uwp/releases/download/release-uwp-7.2/Microsoft.VCLibs.x64.14.00.appx"
+      }
+    ],
+    "releaseNotesUrl": "https://github.com/uwp-ports/crispy-doom-uwp/releases/tag/release-uwp-7.2",
+    "releaseTag": "release-uwp-7.2"
+  },
+  "helion": {
+    "name": "Helion",
+    "version": "1.1",
+    "releaseDate": "2026-12-23",
+    "firstReleaseDate": "2026-12-23",
+    "assets": [
+      {
+        "id": "helion",
+        "url": "https://github.com/uwp-ports/Helion-uwp/releases/download/uwp-release-1.1/helion-uwp_v1.1_x64.msix"
+      },
+      {
+        "id": "helion-dep",
+        "url": "https://github.com/uwp-ports/Helion-uwp/releases/download/uwp-release-1.1/Microsoft.VCLibs.x64.14.00.appx"
+      }
+    ],
+    "releaseNotesUrl": "https://github.com/uwp-ports/Helion-uwp/releases/tag/uwp-release-1.1",
+    "releaseTag": "uwp-release-1.1"
+  },
+  "swanstationUwp": {
+    "name": "SwanStation UWP",
+    "version": "1.0.1.0",
+    "releaseDate": "2026-12-23",
+    "firstReleaseDate": "2026-10-29",
+    "assets": [
+      {
+        "id": "swanstationuwp",
+        "url": "https://github.com/darkxex/SwanStationUWP/releases/download/v1.0.1/SwanStationXbox_1.0.1.0_x64.msix"
+      },
+      {
+        "id": "swanstationuwp-dep",
+        "url": "https://github.com/darkxex/SwanStationUWP/releases/download/v1.0.1/Microsoft.VCLibs.x64.14.00.appx"
+      }
+    ],
+    "releaseNotesUrl": "https://github.com/darkxex/SwanStationUWP/releases/tag/v1.0.1",
+    "releaseTag": "v1.0.1"
   }
 }

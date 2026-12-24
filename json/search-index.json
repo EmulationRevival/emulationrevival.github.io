@@ -184,6 +184,14 @@
     "category": "Emulators"
   },
   {
+    "app_id": "swanstationUwp",
+    "name": "SwanStation UWP",
+    "description": "SwanStation (PlayStation 1 emulator) port to UWP",
+    "img": "/xbox-dev-mode/images/emulators/swanstation-uwp.webp",
+    "url": "/xbox-dev-mode/emulators.html#swanstation-uwp",
+    "category": "Emulators"
+  },
+  {
     "app_id": "castlevania",
     "name": "Castlevania Revamped",
     "description": "The NES classic re-forged into a Metroid-style adventure",
@@ -821,6 +829,22 @@
     "description": "Daytona USA 2: Power Edition brings Sega's classic Model 3 arcade racer to modern hardware, with enhanced resolutions, widescreen support, online multiplayer and modern steering-wheel compatibility",
     "img": "/xbox-dev-mode/images/game-ports/daytona-usa-2-power-edition.webp",
     "url": "/xbox-dev-mode/ports.html#daytona-usa-2-power-edition",
+    "category": "Ports"
+  },
+  {
+    "app_id": "crispyDoom",
+    "name": "Crispy Doom",
+    "description": "Crispy Doom is a limit-removing enhanced-resolution Doom source port based on Chocolate Doom",
+    "img": "/xbox-dev-mode/images/game-ports/crispy-doom.webp",
+    "url": "/xbox-dev-mode/ports.html#crispy-doom",
+    "category": "Ports"
+  },
+  {
+    "app_id": "helion",
+    "name": "Helion",
+    "description": "A modern fast paced Doom FPS engine",
+    "img": "/xbox-dev-mode/images/game-ports/helion.webp",
+    "url": "/xbox-dev-mode/ports.html#helion",
     "category": "Ports"
   },
   {
