@@ -785,12 +785,17 @@
     - "60FPS"
   contributors:
     developers:
+      - name: "Libretro"
+        github: "https://github.com/libretro"
+        donations:
+          - type: "patreon"
+            url: "https://www.patreon.com/cw/libretro"
+    porters:
       - name: "AngelXex"
         github: "https://github.com/darkxex"
         donations:
           - type: "buymeacoffee"
             url: "https://buymeacoffee.com/angelxex"
-    porters: []
     maintainers: []
   downloads:
     - label: "SwanStation UWP"
