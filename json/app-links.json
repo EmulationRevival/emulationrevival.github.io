@@ -1703,37 +1703,37 @@
   },
   "xbHomebrewVault": {
     "name": "XB Homebrew Vault",
-    "version": "2.0.7",
-    "releaseDate": "2026-09-10",
+    "version": "2.2.0",
+    "releaseDate": "2026-12-25",
     "firstReleaseDate": "2026-06-22",
     "assets": [
       {
         "id": "xbvault-win64",
-        "url": "https://github.com/marcelofrau/xb-homebrew-vault/releases/download/v2.0.7/XBVault-v2.0.7-win-x64-setup.exe"
+        "url": "https://github.com/marcelofrau/xb-homebrew-vault/releases/download/v2.2.0/XBVault-v2.2.0-win-x64-setup.exe"
       },
       {
         "id": "xbvault-win64zip",
-        "url": "https://github.com/marcelofrau/xb-homebrew-vault/releases/download/v2.0.7/XBVault-v2.0.7-win-x64.zip"
+        "url": "https://github.com/marcelofrau/xb-homebrew-vault/releases/download/v2.2.0/XBVault-v2.2.0-win-x64.zip"
       },
       {
         "id": "xbvault-win64arm",
-        "url": "https://github.com/marcelofrau/xb-homebrew-vault/releases/download/v2.0.7/XBVault-v2.0.7-win-arm64.zip"
+        "url": "https://github.com/marcelofrau/xb-homebrew-vault/releases/download/v2.2.0/XBVault-v2.2.0-win-arm64.zip"
       },
       {
         "id": "xbvault-linux",
-        "url": "https://github.com/marcelofrau/xb-homebrew-vault/releases/download/v2.0.7/XBVault-v2.0.7-linux-x64.zip"
+        "url": "https://github.com/marcelofrau/xb-homebrew-vault/releases/download/v2.2.0/XBVault-v2.2.0-linux-x64.zip"
       },
       {
         "id": "xbvault-mac",
-        "url": "https://github.com/marcelofrau/xb-homebrew-vault/releases/download/v2.0.7/XBVault-v2.0.7-osx-arm64.zip"
+        "url": "https://github.com/marcelofrau/xb-homebrew-vault/releases/download/v2.2.0/XBVault-v2.2.0-osx-arm64.zip"
       },
       {
         "id": "xbvault-macintel",
-        "url": "https://github.com/marcelofrau/xb-homebrew-vault/releases/download/v2.0.7/XBVault-v2.0.7-osx-x64.zip"
+        "url": "https://github.com/marcelofrau/xb-homebrew-vault/releases/download/v2.2.0/XBVault-v2.2.0-osx-x64.zip"
       }
     ],
-    "releaseNotesUrl": "https://github.com/marcelofrau/xb-homebrew-vault/releases/tag/v2.0.7",
-    "releaseTag": "v2.0.7"
+    "releaseNotesUrl": "https://github.com/marcelofrau/xb-homebrew-vault/releases/tag/v2.2.0",
+    "releaseTag": "v2.2.0"
   },
   "megaManX816Bit": {
     "name": "Mega Man X8 16-bit",
@@ -2143,31 +2143,31 @@
   },
   "gameVault": {
     "name": "Game Vault",
-    "version": "0.16.1.3990",
+    "version": "0.16.1.4020",
     "releaseDate": "2026-12-25",
     "firstReleaseDate": "2026-10-22",
     "assets": [
       {
         "id": "gamevault",
-        "url": "https://github.com/skitzellez/xbox-game-vault/releases/download/v0.16.1.3990/GameVault-Setup.zip"
+        "url": "https://github.com/skitzellez/xbox-game-vault/releases/download/v0.16.1.4020/GameVault-Setup.zip"
       }
     ],
-    "releaseNotesUrl": "https://github.com/skitzellez/xbox-game-vault/releases/tag/v0.16.1.3990",
-    "releaseTag": "v0.16.1.3990"
+    "releaseNotesUrl": "https://github.com/skitzellez/xbox-game-vault/releases/tag/v0.16.1.4020",
+    "releaseTag": "v0.16.1.4020"
   },
   "xbased": {
     "name": "xbased",
-    "version": "1.4.7",
-    "releaseDate": "2026-12-23",
+    "version": "1.4.8",
+    "releaseDate": "2026-12-25",
     "firstReleaseDate": "2026-11-03",
     "assets": [
       {
         "id": "xbased",
-        "url": "https://github.com/crazyriddler/xbased/releases/download/v1.4.7/xbased-1.4.7-xbox-x64.appx"
+        "url": "https://github.com/crazyriddler/xbased/releases/download/v1.4.8/xbased-1.4.8-xbox-x64.appx"
       }
     ],
-    "releaseNotesUrl": "https://github.com/crazyriddler/xbased/releases/tag/v1.4.7",
-    "releaseTag": "v1.4.7"
+    "releaseNotesUrl": "https://github.com/crazyriddler/xbased/releases/tag/v1.4.8",
+    "releaseTag": "v1.4.8"
   },
   "scudRace": {
     "name": "Scud Race",
