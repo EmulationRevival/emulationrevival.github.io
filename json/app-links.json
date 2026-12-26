@@ -119,17 +119,17 @@
   },
   "youtubeRevanced": {
     "name": "YouTube Revanced",
-    "version": "1.0.48",
-    "releaseDate": "2026-12-18",
+    "version": "1.0.51",
+    "releaseDate": "2026-12-26",
     "firstReleaseDate": "2026-12-11",
     "assets": [
       {
         "id": "youtuberevanced",
-        "url": "https://github.com/RenTulu/YouTube-uwp/releases/download/v1.0.48/YouTubeReVanced-Xbox.zip"
+        "url": "https://github.com/RenTulu/YouTube-uwp/releases/download/v1.0.51/YouTubeReVanced-Xbox.zip"
       }
     ],
-    "releaseNotesUrl": "https://github.com/RenTulu/YouTube-uwp/releases/tag/v1.0.48",
-    "releaseTag": "v1.0.48"
+    "releaseNotesUrl": "https://github.com/RenTulu/YouTube-uwp/releases/tag/v1.0.51",
+    "releaseTag": "v1.0.51"
   },
   "zune": {
     "name": "Zune",
@@ -2143,17 +2143,17 @@
   },
   "gameVault": {
     "name": "Game Vault",
-    "version": "0.16.1.4110",
+    "version": "0.16.1.4120",
     "releaseDate": "2026-12-26",
     "firstReleaseDate": "2026-10-22",
     "assets": [
       {
         "id": "gamevault",
-        "url": "https://github.com/skitzellez/xbox-game-vault/releases/download/v0.16.1.4110/GameVault-Setup.zip"
+        "url": "https://github.com/skitzellez/xbox-game-vault/releases/download/v0.16.1.4120/GameVault-Setup.zip"
       }
     ],
-    "releaseNotesUrl": "https://github.com/skitzellez/xbox-game-vault/releases/tag/v0.16.1.4110",
-    "releaseTag": "v0.16.1.4110"
+    "releaseNotesUrl": "https://github.com/skitzellez/xbox-game-vault/releases/tag/v0.16.1.4120",
+    "releaseTag": "v0.16.1.4120"
   },
   "xbased": {
     "name": "xbased",
@@ -2218,20 +2218,20 @@
   "helion": {
     "name": "Helion",
     "version": "1.1",
-    "releaseDate": "2026-12-23",
+    "releaseDate": "2026-12-26",
     "firstReleaseDate": "2026-12-23",
     "assets": [
       {
         "id": "helion",
-        "url": "https://github.com/uwp-ports/Helion-uwp/releases/download/uwp-release-1.1/helion-uwp_v1.1_x64.msix"
+        "url": "https://github.com/uwp-ports/Helion-uwp/releases/download/uwp-release-1.1b/helion-uwp_v1.1b_x64.msix"
       },
       {
         "id": "helion-dep",
-        "url": "https://github.com/uwp-ports/Helion-uwp/releases/download/uwp-release-1.1/Microsoft.VCLibs.x64.14.00.appx"
+        "url": "https://github.com/uwp-ports/Helion-uwp/releases/download/uwp-release-1.1b/Microsoft.VCLibs.x64.14.00.appx"
       }
     ],
-    "releaseNotesUrl": "https://github.com/uwp-ports/Helion-uwp/releases/tag/uwp-release-1.1",
-    "releaseTag": "uwp-release-1.1"
+    "releaseNotesUrl": "https://github.com/uwp-ports/Helion-uwp/releases/tag/uwp-release-1.1b",
+    "releaseTag": "uwp-release-1.1b"
   },
   "swanstationUwp": {
     "name": "SwanStation UWP",
