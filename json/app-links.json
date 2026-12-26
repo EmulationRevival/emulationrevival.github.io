@@ -2057,17 +2057,17 @@
   },
   "ymirUwp": {
     "name": "Ymir UWP",
-    "version": "0.4.2.1",
-    "releaseDate": "2026-10-24",
+    "version": "0.4.4.1434",
+    "releaseDate": "2026-12-25",
     "firstReleaseDate": "2026-10-24",
     "assets": [
       {
         "id": "ymiruwp",
-        "url": "https://github.com/marcelofrau/Ymir/releases/download/uwp-v0.4.2.1/ymir-uwp_0.4.2.1_x64.zip"
+        "url": "https://github.com/marcelofrau/Ymir/releases/download/uwp-v0.4.4.1434/ymir-uwp_0.4.4.1434_x64.zip"
       }
     ],
-    "releaseNotesUrl": "https://github.com/marcelofrau/Ymir/releases/tag/uwp-v0.4.2.1",
-    "releaseTag": "uwp-v0.4.2.1"
+    "releaseNotesUrl": "https://github.com/marcelofrau/Ymir/releases/tag/uwp-v0.4.4.1434",
+    "releaseTag": "uwp-v0.4.4.1434"
   },
   "meleeUwp": {
     "name": "Melee UWP",
@@ -2143,17 +2143,17 @@
   },
   "gameVault": {
     "name": "Game Vault",
-    "version": "0.16.1.4020",
-    "releaseDate": "2026-12-25",
+    "version": "0.16.1.4025",
+    "releaseDate": "2026-12-26",
     "firstReleaseDate": "2026-10-22",
     "assets": [
       {
         "id": "gamevault",
-        "url": "https://github.com/skitzellez/xbox-game-vault/releases/download/v0.16.1.4020/GameVault-Setup.zip"
+        "url": "https://github.com/skitzellez/xbox-game-vault/releases/download/v0.16.1.4025/GameVault-Setup.zip"
       }
     ],
-    "releaseNotesUrl": "https://github.com/skitzellez/xbox-game-vault/releases/tag/v0.16.1.4020",
-    "releaseTag": "v0.16.1.4020"
+    "releaseNotesUrl": "https://github.com/skitzellez/xbox-game-vault/releases/tag/v0.16.1.4025",
+    "releaseTag": "v0.16.1.4025"
   },
   "xbased": {
     "name": "xbased",
