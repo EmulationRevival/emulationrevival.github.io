@@ -2143,31 +2143,31 @@
   },
   "gameVault": {
     "name": "Game Vault",
-    "version": "0.16.1.4120",
-    "releaseDate": "2026-12-26",
+    "version": "0.16.1.4151",
+    "releaseDate": "2026-12-27",
     "firstReleaseDate": "2026-10-22",
     "assets": [
       {
         "id": "gamevault",
-        "url": "https://github.com/skitzellez/xbox-game-vault/releases/download/v0.16.1.4120/GameVault-Setup.zip"
+        "url": "https://github.com/skitzellez/xbox-game-vault/releases/download/v0.16.1.4151/GameVault-Setup.zip"
       }
     ],
-    "releaseNotesUrl": "https://github.com/skitzellez/xbox-game-vault/releases/tag/v0.16.1.4120",
-    "releaseTag": "v0.16.1.4120"
+    "releaseNotesUrl": "https://github.com/skitzellez/xbox-game-vault/releases/tag/v0.16.1.4151",
+    "releaseTag": "v0.16.1.4151"
   },
   "xbased": {
     "name": "xbased",
-    "version": "1.4.8",
-    "releaseDate": "2026-12-25",
+    "version": "1.4.9",
+    "releaseDate": "2026-12-27",
     "firstReleaseDate": "2026-11-03",
     "assets": [
       {
         "id": "xbased",
-        "url": "https://github.com/crazyriddler/xbased/releases/download/v1.4.8/xbased-1.4.8-xbox-x64.appx"
+        "url": "https://github.com/crazyriddler/xbased/releases/download/v1.4.9/xbased-1.4.9-xbox-x64.appx"
       }
     ],
-    "releaseNotesUrl": "https://github.com/crazyriddler/xbased/releases/tag/v1.4.8",
-    "releaseTag": "v1.4.8"
+    "releaseNotesUrl": "https://github.com/crazyriddler/xbased/releases/tag/v1.4.9",
+    "releaseTag": "v1.4.9"
   },
   "scudRace": {
     "name": "Scud Race",
