@@ -2057,17 +2057,17 @@
   },
   "ymirUwp": {
     "name": "Ymir UWP",
-    "version": "0.4.4.1434",
-    "releaseDate": "2026-12-25",
+    "version": "0.4.4.1440",
+    "releaseDate": "2026-12-26",
     "firstReleaseDate": "2026-10-24",
     "assets": [
       {
         "id": "ymiruwp",
-        "url": "https://github.com/marcelofrau/Ymir/releases/download/uwp-v0.4.4.1434/ymir-uwp_0.4.4.1434_x64.zip"
+        "url": "https://github.com/marcelofrau/Ymir/releases/download/uwp-v0.4.4.1440/ymir-uwp_0.4.4.1440_x64.zip"
       }
     ],
-    "releaseNotesUrl": "https://github.com/marcelofrau/Ymir/releases/tag/uwp-v0.4.4.1434",
-    "releaseTag": "uwp-v0.4.4.1434"
+    "releaseNotesUrl": "https://github.com/marcelofrau/Ymir/releases/tag/uwp-v0.4.4.1440",
+    "releaseTag": "uwp-v0.4.4.1440"
   },
   "meleeUwp": {
     "name": "Melee UWP",
