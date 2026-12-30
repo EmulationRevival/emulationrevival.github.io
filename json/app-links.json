@@ -1875,17 +1875,17 @@
   },
   "gen1recomp": {
     "name": "Gen1Recomp",
-    "version": "0.4.21",
-    "releaseDate": "2026-12-28",
+    "version": "0.4.29",
+    "releaseDate": "2026-12-30",
     "firstReleaseDate": "2026-07-18",
     "assets": [
       {
         "id": "gen1recomp",
-        "url": "https://github.com/bryanthaboi/gen1recomp/releases/download/v0.4.21/gen1recomp-0.4.21-xbox-uwp.zip"
+        "url": "https://github.com/bryanthaboi/gen1recomp/releases/download/v0.4.29/gen1recomp-0.4.29-xbox-uwp.zip"
       }
     ],
-    "releaseNotesUrl": "https://github.com/bryanthaboi/gen1recomp/releases/tag/v0.4.21",
-    "releaseTag": "v0.4.21"
+    "releaseNotesUrl": "https://github.com/bryanthaboi/gen1recomp/releases/tag/v0.4.29",
+    "releaseTag": "v0.4.29"
   },
   "syphonFilter": {
     "name": "Syphon Filter",
@@ -2143,17 +2143,17 @@
   },
   "gameVault": {
     "name": "Game Vault",
-    "version": "0.16.1.4332",
-    "releaseDate": "2026-12-29",
+    "version": "0.16.1.4351",
+    "releaseDate": "2026-12-30",
     "firstReleaseDate": "2026-10-22",
     "assets": [
       {
         "id": "gamevault",
-        "url": "https://github.com/skitzellez/xbox-game-vault/releases/download/v0.16.1.4332/GameVault-Setup.zip"
+        "url": "https://github.com/skitzellez/xbox-game-vault/releases/download/v0.16.1.4351/GameVault-Setup.zip"
       }
     ],
-    "releaseNotesUrl": "https://github.com/skitzellez/xbox-game-vault/releases/tag/v0.16.1.4332",
-    "releaseTag": "v0.16.1.4332"
+    "releaseNotesUrl": "https://github.com/skitzellez/xbox-game-vault/releases/tag/v0.16.1.4351",
+    "releaseTag": "v0.16.1.4351"
   },
   "xbased": {
     "name": "xbased",
