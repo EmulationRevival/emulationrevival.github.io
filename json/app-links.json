@@ -415,17 +415,17 @@
   },
   "devilutionx": {
     "name": "DevilutionX",
-    "version": "1.5.5",
-    "releaseDate": "2025-10-30",
+    "version": "1.5.6",
+    "releaseDate": "2026-12-31",
     "firstReleaseDate": "2019-03-17",
     "assets": [
       {
         "id": "devilutionx",
-        "url": "https://github.com/diasurgical/DevilutionX/releases/download/1.5.5/devilutionx-xbox-one-series.zip"
+        "url": "https://github.com/diasurgical/DevilutionX/releases/download/1.5.6/devilutionx-xbox-one-series.zip"
       }
     ],
-    "releaseNotesUrl": "https://github.com/diasurgical/DevilutionX/releases/tag/1.5.5",
-    "releaseTag": "1.5.5"
+    "releaseNotesUrl": "https://github.com/diasurgical/DevilutionX/releases/tag/1.5.6",
+    "releaseTag": "1.5.6"
   },
   "dhewm3": {
     "name": "Dhewm 3",
@@ -1875,17 +1875,17 @@
   },
   "gen1recomp": {
     "name": "Gen1Recomp",
-    "version": "0.4.30",
+    "version": "0.4.31",
     "releaseDate": "2026-12-31",
     "firstReleaseDate": "2026-07-18",
     "assets": [
       {
         "id": "gen1recomp",
-        "url": "https://github.com/bryanthaboi/gen1recomp/releases/download/v0.4.30/gen1recomp-0.4.30-xbox-uwp.zip"
+        "url": "https://github.com/bryanthaboi/gen1recomp/releases/download/v0.4.31/gen1recomp-0.4.31-xbox-uwp.zip"
       }
     ],
-    "releaseNotesUrl": "https://github.com/bryanthaboi/gen1recomp/releases/tag/v0.4.30",
-    "releaseTag": "v0.4.30"
+    "releaseNotesUrl": "https://github.com/bryanthaboi/gen1recomp/releases/tag/v0.4.31",
+    "releaseTag": "v0.4.31"
   },
   "syphonFilter": {
     "name": "Syphon Filter",
