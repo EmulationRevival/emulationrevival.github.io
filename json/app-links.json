@@ -1875,17 +1875,17 @@
   },
   "gen1recomp": {
     "name": "Gen1Recomp",
-    "version": "0.4.31",
+    "version": "0.4.35",
     "releaseDate": "2026-12-31",
     "firstReleaseDate": "2026-07-18",
     "assets": [
       {
         "id": "gen1recomp",
-        "url": "https://github.com/bryanthaboi/gen1recomp/releases/download/v0.4.31/gen1recomp-0.4.31-xbox-uwp.zip"
+        "url": "https://github.com/bryanthaboi/gen1recomp/releases/download/v0.4.35/gen1recomp-0.4.35-xbox-uwp.zip"
       }
     ],
-    "releaseNotesUrl": "https://github.com/bryanthaboi/gen1recomp/releases/tag/v0.4.31",
-    "releaseTag": "v0.4.31"
+    "releaseNotesUrl": "https://github.com/bryanthaboi/gen1recomp/releases/tag/v0.4.35",
+    "releaseTag": "v0.4.35"
   },
   "syphonFilter": {
     "name": "Syphon Filter",
@@ -2108,20 +2108,20 @@
   "bt4TagTeamDecomp": {
     "name": "BT4 Tag Team Decomp",
     "version": "0.1.40.0",
-    "releaseDate": "2026-12-09",
+    "releaseDate": "2026-12-31",
     "firstReleaseDate": "2026-11-02",
     "assets": [
       {
         "id": "bt4tagteamdecomp",
-        "url": "https://github.com/YTReviveMe/DBZ-BT4-Tag-Team-Decomp-UWP/releases/download/v0.1.40.0-R4/bt4.msix"
+        "url": "https://github.com/YTReviveMe/DBZ-BT4-Tag-Team-Decomp-UWP/releases/download/0.1.40.0-R5-2.1/bt4.msix"
       },
       {
         "id": "bt4tagteamdecomp-dep",
-        "url": "https://github.com/YTReviveMe/DBZ-BT4-Tag-Team-Decomp-UWP/releases/download/v0.1.40.0-R4/Microsoft.VCLibs.x64.14.00.appx"
+        "url": "https://github.com/YTReviveMe/DBZ-BT4-Tag-Team-Decomp-UWP/releases/download/0.1.40.0-R5-2.1/Microsoft.VCLibs.x64.14.00.appx"
       }
     ],
-    "releaseNotesUrl": "https://github.com/YTReviveMe/DBZ-BT4-Tag-Team-Decomp-UWP/releases/tag/v0.1.40.0-R4",
-    "releaseTag": "v0.1.40.0-R4"
+    "releaseNotesUrl": "https://github.com/YTReviveMe/DBZ-BT4-Tag-Team-Decomp-UWP/releases/tag/0.1.40.0-R5-2.1",
+    "releaseTag": "0.1.40.0-R5-2.1"
   },
   "dbzBurstLimitRecomp": {
     "name": "DBZ Burst Limit Recomp",
@@ -2157,17 +2157,17 @@
   },
   "xbased": {
     "name": "xbased",
-    "version": "1.4.13",
+    "version": "1.4.14",
     "releaseDate": "2026-12-31",
     "firstReleaseDate": "2026-11-03",
     "assets": [
       {
         "id": "xbased",
-        "url": "https://github.com/crazyriddler/xbased/releases/download/v1.4.13/xbased-1.4.13-xbox-x64.appx"
+        "url": "https://github.com/crazyriddler/xbased/releases/download/v1.4.14/xbased-1.4.14-xbox-x64.appx"
       }
     ],
-    "releaseNotesUrl": "https://github.com/crazyriddler/xbased/releases/tag/v1.4.13",
-    "releaseTag": "v1.4.13"
+    "releaseNotesUrl": "https://github.com/crazyriddler/xbased/releases/tag/v1.4.14",
+    "releaseTag": "v1.4.14"
   },
   "scudRace": {
     "name": "Scud Race",
