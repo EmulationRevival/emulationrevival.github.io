@@ -1815,17 +1815,17 @@
   },
   "dosboxPureUwp": {
     "name": "DOSBox Pure UWP",
-    "version": "1.1.0.265",
-    "releaseDate": "2026-12-24",
+    "version": "1.2.0.270",
+    "releaseDate": "2027-01-01",
     "firstReleaseDate": "2026-07-16",
     "assets": [
       {
         "id": "dosboxpureuwp",
-        "url": "https://github.com/marcelofrau/dosbox-pure-uwp/releases/download/v1.1.0.265/dosbox-uwp_1.1.0.265_x64.zip"
+        "url": "https://github.com/marcelofrau/dosbox-pure-uwp/releases/download/v1.2.0.270/dosbox-uwp_1.2.0.270_x64.zip"
       }
     ],
-    "releaseNotesUrl": "https://github.com/marcelofrau/dosbox-pure-uwp/releases/tag/v1.1.0.265",
-    "releaseTag": "v1.1.0.265"
+    "releaseNotesUrl": "https://github.com/marcelofrau/dosbox-pure-uwp/releases/tag/v1.2.0.270",
+    "releaseTag": "v1.2.0.270"
   },
   "uhexen2": {
     "name": "UHexen2",
@@ -2057,17 +2057,17 @@
   },
   "ymirUwp": {
     "name": "Ymir UWP",
-    "version": "0.4.4.1440",
-    "releaseDate": "2026-12-26",
+    "version": "0.4.4.1441",
+    "releaseDate": "2027-01-01",
     "firstReleaseDate": "2026-10-24",
     "assets": [
       {
         "id": "ymiruwp",
-        "url": "https://github.com/marcelofrau/Ymir/releases/download/uwp-v0.4.4.1440/ymir-uwp_0.4.4.1440_x64.zip"
+        "url": "https://github.com/marcelofrau/Ymir/releases/download/uwp-v0.4.4.1441/ymir-uwp_0.4.4.1441_x64.zip"
       }
     ],
-    "releaseNotesUrl": "https://github.com/marcelofrau/Ymir/releases/tag/uwp-v0.4.4.1440",
-    "releaseTag": "uwp-v0.4.4.1440"
+    "releaseNotesUrl": "https://github.com/marcelofrau/Ymir/releases/tag/uwp-v0.4.4.1441",
+    "releaseTag": "uwp-v0.4.4.1441"
   },
   "meleeUwp": {
     "name": "Melee UWP",
