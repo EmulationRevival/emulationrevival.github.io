@@ -2157,17 +2157,17 @@
   },
   "xbased": {
     "name": "xbased",
-    "version": "1.4.14",
-    "releaseDate": "2026-12-31",
+    "version": "1.4.15",
+    "releaseDate": "2027-01-01",
     "firstReleaseDate": "2026-11-03",
     "assets": [
       {
         "id": "xbased",
-        "url": "https://github.com/crazyriddler/xbased/releases/download/v1.4.14/xbased-1.4.14-xbox-x64.appx"
+        "url": "https://github.com/crazyriddler/xbased/releases/download/v1.4.15/xbased-1.4.15-xbox-x64.appx"
       }
     ],
-    "releaseNotesUrl": "https://github.com/crazyriddler/xbased/releases/tag/v1.4.14",
-    "releaseTag": "v1.4.14"
+    "releaseNotesUrl": "https://github.com/crazyriddler/xbased/releases/tag/v1.4.15",
+    "releaseTag": "v1.4.15"
   },
   "scudRace": {
     "name": "Scud Race",
