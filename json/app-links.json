@@ -1957,17 +1957,17 @@
   },
   "scummvm": {
     "name": "ScummVM",
-    "version": "2026.4.1.162",
-    "releaseDate": "2026-12-24",
+    "version": "2026.4.1.167",
+    "releaseDate": "2027-01-01",
     "firstReleaseDate": "2026-08-10",
     "assets": [
       {
         "id": "scummvm",
-        "url": "https://github.com/marcelofrau/scummvm-uwp/releases/download/v2026.4.1.162/scummvm-uwp_2026.4.1.162_x64.zip"
+        "url": "https://github.com/marcelofrau/scummvm-uwp/releases/download/v2026.4.1.167/scummvm-uwp_2026.4.1.167_x64.zip"
       }
     ],
-    "releaseNotesUrl": "https://github.com/marcelofrau/scummvm-uwp/releases/tag/v2026.4.1.162",
-    "releaseTag": "v2026.4.1.162"
+    "releaseNotesUrl": "https://github.com/marcelofrau/scummvm-uwp/releases/tag/v2026.4.1.167",
+    "releaseTag": "v2026.4.1.167"
   },
   "esDe": {
     "name": "ES-DE",
@@ -2157,17 +2157,17 @@
   },
   "xbased": {
     "name": "xbased",
-    "version": "1.4.15",
+    "version": "1.4.16",
     "releaseDate": "2027-01-01",
     "firstReleaseDate": "2026-11-03",
     "assets": [
       {
         "id": "xbased",
-        "url": "https://github.com/crazyriddler/xbased/releases/download/v1.4.15/xbased-1.4.15-xbox-x64.appx"
+        "url": "https://github.com/crazyriddler/xbased/releases/download/v1.4.16/xbased-1.4.16-xbox-x64.appx"
       }
     ],
-    "releaseNotesUrl": "https://github.com/crazyriddler/xbased/releases/tag/v1.4.15",
-    "releaseTag": "v1.4.15"
+    "releaseNotesUrl": "https://github.com/crazyriddler/xbased/releases/tag/v1.4.16",
+    "releaseTag": "v1.4.16"
   },
   "scudRace": {
     "name": "Scud Race",
