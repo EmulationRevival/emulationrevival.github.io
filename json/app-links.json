@@ -1703,37 +1703,37 @@
   },
   "xbHomebrewVault": {
     "name": "XB Homebrew Vault",
-    "version": "2.3.0",
-    "releaseDate": "2026-12-29",
+    "version": "3.0.0",
+    "releaseDate": "2027-01-01",
     "firstReleaseDate": "2026-06-22",
     "assets": [
       {
         "id": "xbvault-win64",
-        "url": "https://github.com/marcelofrau/xb-homebrew-vault/releases/download/v2.3.0/XBVault-v2.3.0-win-x64-setup.exe"
+        "url": "https://github.com/marcelofrau/xb-homebrew-vault/releases/download/v3.0.0/XBVault-v3.0.0-win-x64-setup.exe"
       },
       {
         "id": "xbvault-win64zip",
-        "url": "https://github.com/marcelofrau/xb-homebrew-vault/releases/download/v2.3.0/XBVault-v2.3.0-win-x64.zip"
+        "url": "https://github.com/marcelofrau/xb-homebrew-vault/releases/download/v3.0.0/XBVault-v3.0.0-win-x64.zip"
       },
       {
         "id": "xbvault-win64arm",
-        "url": "https://github.com/marcelofrau/xb-homebrew-vault/releases/download/v2.3.0/XBVault-v2.3.0-win-arm64.zip"
+        "url": "https://github.com/marcelofrau/xb-homebrew-vault/releases/download/v3.0.0/XBVault-v3.0.0-win-arm64.zip"
       },
       {
         "id": "xbvault-linux",
-        "url": "https://github.com/marcelofrau/xb-homebrew-vault/releases/download/v2.3.0/XBVault-v2.3.0-linux-x64.zip"
+        "url": "https://github.com/marcelofrau/xb-homebrew-vault/releases/download/v3.0.0/XBVault-v3.0.0-linux-x64.zip"
       },
       {
         "id": "xbvault-mac",
-        "url": "https://github.com/marcelofrau/xb-homebrew-vault/releases/download/v2.3.0/XBVault-v2.3.0-osx-arm64.zip"
+        "url": "https://github.com/marcelofrau/xb-homebrew-vault/releases/download/v3.0.0/XBVault-v3.0.0-osx-arm64.zip"
       },
       {
         "id": "xbvault-macintel",
-        "url": "https://github.com/marcelofrau/xb-homebrew-vault/releases/download/v2.3.0/XBVault-v2.3.0-osx-x64.zip"
+        "url": "https://github.com/marcelofrau/xb-homebrew-vault/releases/download/v3.0.0/XBVault-v3.0.0-osx-x64.zip"
       }
     ],
-    "releaseNotesUrl": "https://github.com/marcelofrau/xb-homebrew-vault/releases/tag/v2.3.0",
-    "releaseTag": "v2.3.0"
+    "releaseNotesUrl": "https://github.com/marcelofrau/xb-homebrew-vault/releases/tag/v3.0.0",
+    "releaseTag": "v3.0.0"
   },
   "megaManX816Bit": {
     "name": "Mega Man X8 16-bit",
@@ -1861,17 +1861,17 @@
   },
   "xFiles": {
     "name": "X-Files",
-    "version": "1.8.0.1527",
-    "releaseDate": "2026-10-22",
+    "version": "2.0.0.1590",
+    "releaseDate": "2027-01-01",
     "firstReleaseDate": "2026-07-21",
     "assets": [
       {
         "id": "xfiles",
-        "url": "https://github.com/marcelofrau/x-files-uwp/releases/download/v1.8.0.1527/xfiles_1.8.0.1527_x64.zip"
+        "url": "https://github.com/marcelofrau/x-files-uwp/releases/download/v2.0.0.1590/xfiles_2.0.0.1590_x64.zip"
       }
     ],
-    "releaseNotesUrl": "https://github.com/marcelofrau/x-files-uwp/releases/tag/v1.8.0.1527",
-    "releaseTag": "v1.8.0.1527"
+    "releaseNotesUrl": "https://github.com/marcelofrau/x-files-uwp/releases/tag/v2.0.0.1590",
+    "releaseTag": "v2.0.0.1590"
   },
   "gen1recomp": {
     "name": "Gen1Recomp",
